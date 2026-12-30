@@ -1,0 +1,57 @@
+prodcodeid	term	original_row_index	dmdid	ProductName	Formulation	RouteOfAdministration	DrugSubstanceName	SubstanceStrength	BNFChapter	DrugIssues
+868141000033114	Marevan 1mg tablets (Advanz Pharma)	7884	933311000001105.0	Marevan 1mg tablets	Tablet/ Oral Tablet	Oral	Warfarin sodium	1.000mg		89629
+868241000033119	Marevan 3mg tablets (Advanz Pharma)	7885	284011000001104.0	Marevan 3mg tablets	Tablet/ Oral Tablet	Oral	Warfarin sodium	3.000mg		74466
+868341000033112	Marevan 5mg tablets (Advanz Pharma)	7886	461911000001100.0	Marevan 5mg tablets	Tablet/ Oral Tablet	Oral	Warfarin sodium	5.000mg		43476
+1081541000033110	Phenindione 10mg tablets	9814	4.22153110000011e+16	Phenindione 10mg tablets	Tablet/ Oral Tablet	Oral	Phenindione	10.000mg	2080200.0	43872
+1082341000033112	Phenindione 25mg tablets	9822	4.22154110000011e+16	Phenindione 25mg tablets	Tablet/ Oral Tablet	Oral	Phenindione	25.000mg	2080200.0	29814
+1082441000033118	Phenindione 50mg tablets	9823	4.22155110000011e+16	Phenindione 50mg tablets	Tablet/ Oral Tablet	Oral	Phenindione	50.000mg	2080200.0	26444
+1337341000033116	Sinthrome 1mg tablets (Norgine Pharmaceuticals Ltd)	11837	738511000001103.0	Sinthrome 1mg tablets	Tablet/ Oral Tablet	Oral	Acenocoumarol	1.000mg		148182
+1531641000033118	Warfarin 1mg tablets	13569	4.22175110000011e+16	Warfarin 1mg tablets	Tablet/ Oral Tablet	Oral	Warfarin sodium	1.000mg	2080200.0	29138369
+1531741000033110	Warfarin 3mg tablets	13570	4.22176110000011e+16	Warfarin 3mg tablets	Tablet/ Oral Tablet	Oral	Warfarin sodium	3.000mg	2080200.0	24388695
+1531841000033117	Warfarin 5mg tablets	13571	4.22179110000011e+16	Warfarin 5mg tablets	Tablet/ Oral Tablet	Oral	Warfarin sodium	5.000mg	2080200.0	9946461
+1819641000033114	Warfarin 500microgram tablets	15975	4.22178110000011e+16	Warfarin 500microgram tablets	Tablet/ Oral Tablet	Oral	Warfarin sodium	500.000microgram	2080200.0	3316275
+1819741000033117	Marevan 500microgram tablets (Advanz Pharma)	15976	204811000001109.0	Marevan 500microgram tablets	Tablet/ Oral Tablet	Oral	Warfarin sodium	500.000microgram		14808
+2620141000033114	Warfarin 5mg/5ml oral suspension	21409	8798811000001103.0	Warfarin 5mg/5ml oral suspension	Oral suspension	Oral	Warfarin sodium	1.000mg/1.000ml	2080200.0	3880
+2639041000033119	Warfarin 10mg/5ml oral suspension	21558	8798011000001109.0	Warfarin 10mg/5ml oral suspension	Oral suspension	Oral	Warfarin sodium	2.000mg/1.000ml	2080200.0	586
+3097541000033112	Acenocoumarol 1mg tablets	25480	4.22058110000011e+16	Acenocoumarol 1mg tablets	Tablet/ Oral Tablet	Oral	Acenocoumarol	1.000mg	2080200.0	137114
+4500241000033113	Dabigatran etexilate 75mg capsules	32754	1.3532911000001104e+16	Dabigatran etexilate 75mg capsules	Capsule/ Oral capsule	Oral	Dabigatran etexilate mesilate	75.000mg	2080200.0	19831
+4500341000033115	Dabigatran etexilate 110mg capsules	32755	1.3532811000001108e+16	Dabigatran etexilate 110mg capsules	Capsule/ Oral capsule	Oral	Dabigatran etexilate mesilate	110.000mg	2080200.0	1002736
+4500441000033114	Pradaxa 75mg capsules (Boehringer Ingelheim Ltd)	32756	1.3504711000001102e+16	Pradaxa 75mg capsules	Capsule/ Oral capsule	Oral	Dabigatran etexilate mesilate	75.000mg		870
+4500541000033110	Pradaxa 110mg capsules (Boehringer Ingelheim Ltd)	32757	1.3505411000001108e+16	Pradaxa 110mg capsules	Capsule/ Oral capsule	Oral	Dabigatran etexilate mesilate	110.000mg		15522
+4656341000033115	Rivaroxaban 10mg tablets	33981	1.4254711000001104e+16	Rivaroxaban 10mg tablets	Tablet/ Oral Tablet	Oral	Rivaroxaban	10.000mg	2080200.0	770306
+4656441000033114	Xarelto 10mg tablets (Bayer Plc)	33982	1.4237311000001106e+16	Xarelto 10mg tablets	Tablet/ Oral Tablet	Oral	Rivaroxaban	10.000mg		2437
+6000541000033119	Warfarin 1mg/5ml oral solution	44150	8798111000001105.0	Warfarin 1mg/5ml oral solution	Oral solution	Oral	Warfarin sodium	200.000microgram/1.000ml	2080200.0	161
+6000641000033118	Warfarin 3mg/5ml oral solution	44151	8798511000001101.0	Warfarin 3mg/5ml oral solution	Oral solution	Oral	Warfarin sodium	600.000microgram/1.000ml	2080200.0	319
+6000741000033110	Warfarin 5mg/5ml oral solution	44152	8798711000001106.0	Warfarin 5mg/5ml oral solution	Oral solution	Oral	Warfarin sodium	1.000mg/1.000ml	2080200.0	498
+6000841000033117	Warfarin 1mg/5ml oral suspension	44153	8798211000001104.0	Warfarin 1mg/5ml oral suspension	Oral suspension	Oral	Warfarin sodium	200.000microgram/1.000ml	2080200.0	357
+6000941000033113	Warfarin 3mg/5ml oral suspension	44154	8798611000001102.0	Warfarin 3mg/5ml oral suspension	Oral suspension	Oral	Warfarin sodium	600.000microgram/1.000ml	2080200.0	7
+6066441000033118	Warfarin 1mg/ml oral suspension sugar free	44671	1.8290011000001104e+16	Warfarin 1mg/ml oral suspension sugar free	Oral suspension	Oral	Warfarin sodium	1.000mg/1.000ml	2080200.0	18715
+6436141000033111	Dabigatran etexilate 150mg capsules	47276	1.94698110000011e+16	Dabigatran etexilate 150mg capsules	Capsule/ Oral capsule	Oral	Dabigatran etexilate mesilate	150.000mg	2080200.0	845258
+6436241000033116	Pradaxa 150mg capsules (Boehringer Ingelheim Ltd)	47277	1.9465811000001104e+16	Pradaxa 150mg capsules	Capsule/ Oral capsule	Oral	Dabigatran etexilate mesilate	150.000mg		13563
+6444441000033114	Apixaban 2.5mg tablets	47356	4.22064110000011e+16	Apixaban 2.5mg tablets	Tablet/ Oral Tablet	Oral	Apixaban	2.500mg	2080200.0	8701425
+6444541000033110	Eliquis 2.5mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	47357	1.9506911000001104e+16	Eliquis 2.5mg tablets	Tablet/ Oral Tablet	Oral	Apixaban	2.500mg		24143
+6511341000033117	Rivaroxaban 15mg tablets	47962	1.98421110000011e+16	Rivaroxaban 15mg tablets	Tablet/ Oral Tablet	Oral	Rivaroxaban	15.000mg	2080200.0	3996689
+6511441000033111	Rivaroxaban 20mg tablets	47963	1.9842211000001108e+16	Rivaroxaban 20mg tablets	Tablet/ Oral Tablet	Oral	Rivaroxaban	20.000mg	2080200.0	10658384
+6511541000033112	Xarelto 15mg tablets (Bayer Plc)	47964	1.9840811000001108e+16	Xarelto 15mg tablets	Tablet/ Oral Tablet	Oral	Rivaroxaban	15.000mg		6737
+6511641000033113	Xarelto 20mg tablets (Bayer Plc)	47965	1.98414110000011e+16	Xarelto 20mg tablets	Tablet/ Oral Tablet	Oral	Rivaroxaban	20.000mg		31430
+8232941000033119	Apixaban 5mg tablets	51895	4.22065110000011e+16	Apixaban 5mg tablets	Tablet/ Oral Tablet	Oral	Apixaban	5.000mg	2080200.0	16460090
+8233041000033112	Eliquis 5mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	51896	2.1677511000001104e+16	Eliquis 5mg tablets	Tablet/ Oral Tablet	Oral	Apixaban	5.000mg		47209
+9704541000033116	Rivaroxaban 2.5mg tablets	58864	2.7810711000001104e+16	Rivaroxaban 2.5mg tablets	Tablet/ Oral Tablet	Oral	Rivaroxaban	2.500mg	2080200.0	196771
+9704641000033115	Xarelto 2.5mg tablets (Bayer Plc)	58865	2.7160311000001104e+16	Xarelto 2.5mg tablets	Tablet/ Oral Tablet	Oral	Rivaroxaban	2.500mg		304
+10493541000033110	Edoxaban 15mg tablets	61942	2.99032110000011e+16	Edoxaban 15mg tablets	Tablet/ Oral Tablet	Oral	Edoxaban tosilate	15.000mg	2080200.0	11309
+10493641000033111	Edoxaban 30mg tablets	61943	2.9903311000001108e+16	Edoxaban 30mg tablets	Tablet/ Oral Tablet	Oral	Edoxaban tosilate	30.000mg	2080200.0	2754989
+10493741000033119	Edoxaban 60mg tablets	61944	2.99034110000011e+16	Edoxaban 60mg tablets	Tablet/ Oral Tablet	Oral	Edoxaban tosilate	60.000mg	2080200.0	3778345
+10493841000033112	Lixiana 15mg tablets (Daiichi Sankyo UK Ltd)	61945	2.99021110000011e+16	Lixiana 15mg tablets	Tablet/ Oral Tablet	Oral	Edoxaban tosilate	15.000mg		5
+10493941000033116	Lixiana 30mg tablets (Daiichi Sankyo UK Ltd)	61946	2.9902411000001104e+16	Lixiana 30mg tablets	Tablet/ Oral Tablet	Oral	Edoxaban tosilate	30.000mg		6646
+10494041000033119	Lixiana 60mg tablets (Daiichi Sankyo UK Ltd)	61947	2.9902711000001104e+16	Lixiana 60mg tablets	Tablet/ Oral Tablet	Oral	Edoxaban tosilate	60.000mg		13998
+12407041000033117	Rivaroxaban 15mg tablets and Rivaroxaban 20mg tablets	68967	3.4819111000001104e+16	Rivaroxaban 15mg tablets and Rivaroxaban 20mg tablets	Not applicable	Route of administration not applicable			2080200.0	914
+12407141000033118	Xarelto 15mg/20mg treatment initiation pack (Bayer Plc)	68968	3.4793111000001104e+16	Xarelto 15mg/20mg treatment initiation pack	Not applicable					13
+13841341000033118	Rivaroxaban 1mg/ml granules for oral suspension sugar free	75712	3.96092110000011e+16	Rivaroxaban 1mg/ml granules for oral suspension sugar free	Oral suspension/ Granules for oral suspension	Oral	Rivaroxaban	1.000mg/1.000ml	2080200.0	2810
+13841441000033112	Xarelto 1mg/ml granules for oral suspension (Bayer Plc)	75713	3.95050110000011e+16	Xarelto 1mg/ml granules for oral suspension	Oral suspension/ Granules for oral suspension	Oral	Rivaroxaban	1.000mg/1.000ml		166
+14236341000033115	Dabigatran etexilate 110mg granules sachets sugar free	78484	4.21676110000011e+16	Dabigatran etexilate 110mg granules sachets sugar free	Granules/ Oral granules	Oral	Dabigatran etexilate mesilate	110.000mg	2080200.0	58
+14236441000033114	Dabigatran etexilate 150mg granules sachets sugar free	78485	4.21677110000011e+16	Dabigatran etexilate 150mg granules sachets sugar free	Granules/ Oral granules	Oral	Dabigatran etexilate mesilate	150.000mg	2080200.0	14
+14432641000033113	Rivaroxaban 10mg capsules	79230	4.29575110000011e+16	Rivaroxaban 10mg capsules	Oral capsule	Oral	Rivaroxaban	10.000mg	2080200.0	1983
+14432741000033116	Rivaroxaban 20mg capsules	79231	4.29577110000011e+16	Rivaroxaban 20mg capsules	Oral capsule	Oral	Rivaroxaban	20.000mg	2080200.0	4906
+14432941000033118	Rivaroxaban 15mg capsules	79232	4.295761100000111e+16	Rivaroxaban 15mg capsules	Oral capsule	Oral	Rivaroxaban	15.000mg	2080200.0	1856
+14947341000033116	Rivaroxaban 5mg/ml oral suspension sugar free	80229	4.51601110000011e+16	Rivaroxaban 5mg/ml oral suspension sugar free	Oral suspension	Oral	Rivaroxaban	5.000mg/1.000ml		217
+15476841000033115	Apixaban 1mg/ml oral suspension sugar free	80859	4.57073110000011e+16	Apixaban 1mg/ml oral suspension sugar free	Oral suspension	Oral	Apixaban	1.000mg/1.000ml		53

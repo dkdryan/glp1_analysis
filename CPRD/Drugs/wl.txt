@@ -1,0 +1,6 @@
+prodcodeid	term	original_row_index	dmdid	ProductName	Formulation	RouteOfAdministration	DrugSubstanceName	SubstanceStrength	BNFChapter	DrugIssues
+1661741000033113	Orlistat 120mg capsules	14576	4.23568110000011e+16	Orlistat 120mg capsules	Capsule/ Oral capsule	Oral	Orlistat	120.000mg	4050100.0	4904775
+1711941000033117	Xenical 120mg capsules (Neon Healthcare Ltd)	14963	460711000001105.0	Xenical 120mg capsules	Capsule/ Oral capsule	Oral	Orlistat	120.000mg		147403
+6111241000033116	Orlistat 60mg capsules	44954	4.23569110000011e+16	Orlistat 60mg capsules	Capsule/ Oral capsule	Oral	Orlistat	60.000mg	4050100.0	34042
+14128941000033119	Setmelanotide 10mg/1ml solution for injection vials	77859	4.11102110000011e+16	Setmelanotide 10mg/1ml solution for injection vials	Solution for injection	Subcutaneous	Setmelanotide	10.000mg/1.000ml	4050200.0	12
+14129141000033110	Imcivree 10mg/1ml solution for injection vials (Rhythm Pharmaceuticals UK Ltd)	77861	4.11003110000011e+16	Imcivree 10mg/1ml solution for injection vials	Solution for injection	Subcutaneous	Setmelanotide	10.000mg/1.000ml		1

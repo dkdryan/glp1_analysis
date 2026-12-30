@@ -1,0 +1,125 @@
+prodcodeid	term	original_row_index	dmdid	ProductName	Formulation	RouteOfAdministration	DrugSubstanceName	SubstanceStrength	BNFChapter	DrugIssues
+2841000033117	Acipimox 250mg capsules	27	4.22059110000011e+16	Acipimox 250mg capsules	Capsule/ Oral capsule	Oral	Acipimox	250.000mg	2120000.0	44202
+91941000033117	Atorvastatin 10mg tablets	839	3.96954110000011e+16	Atorvastatin 10mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	10.000mg	2120000.0	44813631
+92041000033111	Atorvastatin 20mg tablets	840	3.97330110000011e+16	Atorvastatin 20mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	20.000mg	2120000.0	105894561
+92141000033110	Atorvastatin 40mg tablets	841	3.97331110000011e+16	Atorvastatin 40mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	40.000mg	2120000.0	70220432
+144941000033118	Bezalip 200mg tablets (Teva UK Ltd)	1332	130711000001102.0	Bezalip 200mg tablets	Tablet/ Oral Tablet	Oral	Bezafibrate	200.000mg		84021
+145041000033118	Bezalip Mono 400mg modified-release tablets (Teva UK Ltd)	1333	349711000001104.0	Bezalip Mono 400mg modified-release tablets	Modified-release tablet	Oral	Bezafibrate	400.000mg		881920
+145841000033113	Bezafibrate 200mg tablets	1339	4.22068110000011e+16	Bezafibrate 200mg tablets	Tablet/ Oral Tablet	Oral	Bezafibrate	200.000mg	2120000.0	712492
+145941000033117	Bezafibrate 400mg modified-release tablets	1340	3.90202110000011e+16	Bezafibrate 400mg modified-release tablets	Modified-release tablet	Oral	Bezafibrate	400.000mg	2120000.0	3334280
+258541000033118	Ciprofibrate 100mg tablets	2306	4.22074110000011e+16	Ciprofibrate 100mg tablets	Tablet/ Oral Tablet	Oral	Ciprofibrate	100.000mg	2120000.0	615442
+359441000033119	Colestid Orange 5g granules sachets (Pfizer Ltd)	3254	4083711000001101.0	Colestid Orange 5g granules sachets	Granules for oral suspension/ Granules	Oral	Colestipol hydrochloride	5.000gram		16254
+564541000033112	Fenofibrate 200mg capsules	5089	9843611000001100.0	Fenofibrate 200mg capsules	Capsule/ Oral capsule	Oral	Fenofibrate	200.000mg	2120000.0	475945
+564641000033113	Fenofibrate micronised 67mg capsules	5090	4.22102110000011e+16	Fenofibrate micronised 67mg capsules	Capsule/ Oral capsule	Oral	Fenofibrate micronised	67.000mg	2120000.0	306866
+578641000033114	Fluvastatin 20mg capsules	5225	3.96930110000011e+16	Fluvastatin 20mg capsules	Capsule/ Oral capsule	Oral	Fluvastatin sodium	20.000mg	2120000.0	962876
+578741000033117	Fluvastatin 40mg capsules	5226	3.96931110000011e+16	Fluvastatin 40mg capsules	Capsule/ Oral capsule	Oral	Fluvastatin sodium	40.000mg	2120000.0	1074086
+819941000033119	Lescol 20mg capsules (Novartis Pharmaceuticals UK Ltd)	7453	84811000001104.0	Lescol 20mg capsules	Capsule/ Oral capsule	Oral	Fluvastatin sodium	20.000mg		34702
+820041000033116	Lescol 40mg capsules (Novartis Pharmaceuticals UK Ltd)	7454	409611000001108.0	Lescol 40mg capsules	Capsule/ Oral capsule	Oral	Fluvastatin sodium	40.000mg		22132
+834841000033118	Lipostat 10mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	7577	802411000001108.0	Lipostat 10mg tablets	Tablet/ Oral Tablet	Oral	Pravastatin sodium	10.000mg		150021
+834941000033114	Lipostat 20mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	7578	454111000001107.0	Lipostat 20mg tablets	Tablet/ Oral Tablet	Oral	Pravastatin sodium	20.000mg		102249
+836241000033113	Lipitor 10mg tablets (Viatris UK Healthcare Ltd)	7591	643911000001108.0	Lipitor 10mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	10.000mg		372925
+836341000033115	Lipitor 20mg tablets (Viatris UK Healthcare Ltd)	7592	232011000001102.0	Lipitor 20mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	20.000mg		268065
+836441000033114	Lipitor 40mg tablets (Viatris UK Healthcare Ltd)	7593	484211000001108.0	Lipitor 40mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	40.000mg		155865
+836541000033110	Lipostat 40mg tablets (Bristol-Myers Squibb Pharmaceuticals Ltd)	7594	535011000001102.0	Lipostat 40mg tablets	Tablet/ Oral Tablet	Oral	Pravastatin sodium	40.000mg		54853
+836941000033116	Lipantil Micro 67 capsules (Viatris UK Healthcare Ltd)	7598	2957011000001101.0	Lipantil Micro 67 capsules	Capsule/ Oral capsule	Oral	Fenofibrate micronised	67.000mg		16035
+936941000033113	Modalim 100mg tablets (Lexon (UK) Ltd)	8493	1.6207911000001106e+16	Modalim 100mg tablets	Tablet/ Oral Tablet	Oral	Ciprofibrate	100.000mg		57375
+1003341000033117	Olbetam 250mg capsules (Pfizer Ltd)	9098	3698311000001102.0	Olbetam 250mg capsules	Capsule/ Oral capsule	Oral	Acipimox	250.000mg		9492
+1130141000033111	Pravastatin 10mg tablets	10255	4.23798110000011e+16	Pravastatin 10mg tablets	Tablet/ Oral Tablet	Oral	Pravastatin sodium	10.000mg	2120000.0	4677492
+1130241000033116	Pravastatin 20mg tablets	10256	4.23799110000011e+16	Pravastatin 20mg tablets	Tablet/ Oral Tablet	Oral	Pravastatin sodium	20.000mg	2120000.0	6881635
+1136541000033116	Pravastatin 40mg tablets	10318	4.23800110000011e+16	Pravastatin 40mg tablets	Tablet/ Oral Tablet	Oral	Pravastatin sodium	40.000mg	2120000.0	10374793
+1148741000033114	Questran 4g oral powder sachets (Neon Healthcare Ltd)	10433	3257311000001105.0	Questran 4g oral powder sachets	Powder for oral suspension/ Powder	Oral	Colestyramine anhydrous	4.000gram		197935
+1148841000033116	Questran Light 4g oral powder sachets (Neon Healthcare Ltd)	10434	3263311000001105.0	Questran Light 4g oral powder sachets	 Powder for oral suspension/ Powder	Oral	Colestyramine anhydrous	4.000gram		214822
+1336841000033110	Simvastatin 10mg tablets	11832	4.23819110000011e+16	Simvastatin 10mg tablets	Tablet/ Oral Tablet	Oral	Simvastatin	10.000mg	2120000.0	20386742
+1336941000033119	Simvastatin 20mg tablets	11833	4.23821110000011e+16	Simvastatin 20mg tablets	Tablet/ Oral Tablet	Oral	Simvastatin	20.000mg	2120000.0	74733226
+1337541000033111	Simvastatin 40mg tablets	11839	4.23823110000011e+16	Simvastatin 40mg tablets	Tablet/ Oral Tablet	Oral	Simvastatin	40.000mg	2120000.0	121013876
+1562241000033118	Zocor 40mg tablets (Organon Pharma (UK) Ltd)	13843	859611000001107.0	Zocor 40mg tablets	Tablet/ Oral Tablet	Oral	Simvastatin	40.000mg		48492
+1562841000033119	Zocor 10mg tablets (Organon Pharma (UK) Ltd)	13849	108111000001106.0	Zocor 10mg tablets	Tablet/ Oral Tablet	Oral	Simvastatin	10.000mg		392382
+1562941000033110	Zocor 20mg tablets (Organon Pharma (UK) Ltd)	13850	776811000001104.0	Zocor 20mg tablets	Tablet/ Oral Tablet	Oral	Simvastatin	20.000mg		190110
+1862541000033115	Fenofibrate micronised 267mg capsules	16376	4.22101110000011e+16	Fenofibrate micronised 267mg capsules	Capsule/ Oral capsule	Oral	Fenofibrate micronised	267.000mg	2120000.0	977855
+1862641000033119	Lipantil Micro 267 capsules (Viatris UK Healthcare Ltd)	16377	2957911000001102.0	Lipantil Micro 267 capsules	Capsule/ Oral capsule	Oral	Fenofibrate micronised	267.000mg		62269
+1862741000033111	Lipantil Micro 200 capsules (Viatris UK Healthcare Ltd)	16378	2952311000001100.0	Lipantil Micro 200 capsules	Capsule/ Oral capsule	Oral	Fenofibrate micronised	200.000mg		118410
+2066241000033118	Simvastatin 80mg tablets	18050	4.22977110000011e+16	Simvastatin 80mg tablets	Tablet/ Oral Tablet	Oral	Simvastatin	80.000mg	2120000.0	2626414
+2066341000033111	Zocor 80mg tablets (Organon Pharma (UK) Ltd)	18051	113211000001106.0	Zocor 80mg tablets	Tablet/ Oral Tablet	Oral	Simvastatin	80.000mg		3142
+2189041000033110	Fluvastatin 80mg modified-release tablets	19122	3.65664110000011e+16	Fluvastatin 80mg modified-release tablets	Modified-release tablet	Oral	Fluvastatin sodium	80.000mg	2120000.0	335331
+2189141000033114	Lescol XL 80mg tablets (Novartis Pharmaceuticals UK Ltd)	19123	378111000001106.0	Lescol XL 80mg tablets	Modified-release tablet	Oral	Fluvastatin sodium	80.000mg		10519
+2214741000033113	Fenofibrate micronised 160mg tablets	19329	4.22099110000011e+16	Fenofibrate micronised 160mg tablets	Tablet/ Oral Tablet	Oral	Fenofibrate micronised	160.000mg	2120000.0	1554240
+2261041000033114	Atorvastatin 80mg tablets	19567	3.97332110000011e+16	Atorvastatin 80mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	80.000mg	2120000.0	30766452
+2261141000033113	Lipitor 80mg tablets (Viatris UK Healthcare Ltd)	19568	756111000001109.0	Lipitor 80mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	80.000mg		43956
+2762241000033115	Omacor capsules (Ceuta Healthcare Ltd)	22641	4334511000001103.0	Omacor capsules	Capsule/ Oral capsule	Oral	Docosahexaenoic acid/ Eicosapentaenoic acid	380.000mg + 460.000mg		1331785
+2891541000033111	Rosuvastatin 10mg tablets	23705	4.22972110000011e+16	Rosuvastatin 10mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	10.000mg	2120000.0	8424785
+2891641000033112	Rosuvastatin 20mg tablets	23706	4.22973110000011e+16	Rosuvastatin 20mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	20.000mg	2120000.0	3815539
+2891741000033115	Rosuvastatin 40mg tablets	23707	4.22974110000011e+16	Rosuvastatin 40mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	40.000mg	2120000.0	882575
+2891841000033113	Crestor 10mg tablets (AstraZeneca UK Ltd)	23708	4171011000001104.0	Crestor 10mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	10.000mg		175067
+2891941000033117	Crestor 20mg tablets (AstraZeneca UK Ltd)	23709	4171311000001101.0	Crestor 20mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	20.000mg		44713
+2892041000033111	Crestor 40mg tablets (AstraZeneca UK Ltd)	23710	4172111000001108.0	Crestor 40mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	40.000mg		7279
+2906741000033119	Ezetimibe 10mg tablets	23827	4.22098110000011e+16	Ezetimibe 10mg tablets	Tablet/ Oral Tablet	Oral	Ezetimibe	10.000mg	2120000.0	16472887
+2906841000033112	Ezetrol 10mg tablets (Organon Pharma (UK) Ltd)	23828	4495611000001102.0	Ezetrol 10mg tablets	Tablet/ Oral Tablet	Oral	Ezetimibe	10.000mg		244239
+3086341000033118	Colestyramine 4g oral powder sachets	25370	4.23525110000011e+16	Colestyramine 4g oral powder sachets	Powder for oral suspension/ Powder	Oral	Colestyramine anhydrous	4.000gram	2120000.0	561833
+3086441000033112	Colestyramine 4g oral powder sachets sugar free	25371	3336411000001107.0	Colestyramine 4g oral powder sachets sugar free	 Powder for oral suspension/ Powder	Oral	Colestyramine anhydrous	4.000gram	2120000.0	239478
+3188941000033114	Fenofibrate micronised 200mg capsules	26245	4.22100110000011e+16	Fenofibrate micronised 200mg capsules	Capsule/ Oral capsule	Oral	Fenofibrate micronised	200.000mg	2120000.0	852174
+3292441000033116	Simvastatin 20mg / Ezetimibe 10mg tablets	27166	4.23820110000011e+16	Simvastatin 20mg / Ezetimibe 10mg tablets	Tablet/ Oral Tablet	Oral	Ezetimibe/ Simvastatin	10.000mg + 20.000mg	2120000.0	116524
+3292541000033115	Simvastatin 40mg / Ezetimibe 10mg tablets	27167	4.23822110000011e+16	Simvastatin 40mg / Ezetimibe 10mg tablets	Tablet/ Oral Tablet	Oral	Ezetimibe/ Simvastatin	10.000mg + 40.000mg	2120000.0	282154
+3292641000033119	Simvastatin 80mg / Ezetimibe 10mg tablets	27168	4.22976110000011e+16	Simvastatin 80mg / Ezetimibe 10mg tablets	Tablet/ Oral Tablet	Oral	Ezetimibe/ Simvastatin	10.000mg + 80.000mg	2120000.0	49314
+3292741000033111	Inegy 10mg/20mg tablets (Organon Pharma (UK) Ltd)	27169	9309911000001100.0	Inegy 10mg/20mg tablets	Tablet/ Oral Tablet	Oral	Ezetimibe/ Simvastatin	10.000mg + 20.000mg		12244
+3292841000033118	Inegy 10mg/40mg tablets (Organon Pharma (UK) Ltd)	27170	9310311000001108.0	Inegy 10mg/40mg tablets	Tablet/ Oral Tablet	Oral	Ezetimibe/ Simvastatin	10.000mg + 40.000mg		17203
+3292941000033114	Inegy 10mg/80mg tablets (Organon Pharma (UK) Ltd)	27171	9310611000001104.0	Inegy 10mg/80mg tablets	Tablet/ Oral Tablet	Oral	Ezetimibe/ Simvastatin	10.000mg + 80.000mg		2749
+3304141000033110	Simvastatin 20mg/5ml oral suspension	27271	8722111000001104.0	Simvastatin 20mg/5ml oral suspension	Oral suspension	Oral	Simvastatin	4.000mg/1.000ml	2120000.0	19133
+3836041000033114	Rosuvastatin 5mg tablets	27792	4.23818110000011e+16	Rosuvastatin 5mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	5.000mg	2120000.0	6180152
+3836141000033113	Crestor 5mg tablets (AstraZeneca UK Ltd)	27793	9747511000001108.0	Crestor 5mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	5.000mg		59660
+3868741000033118	Atorvastatin 20mg/5ml oral suspension	28070	1.4018311000001108e+16	Atorvastatin 20mg/5ml oral suspension	Oral suspension	Oral	Atorvastatin calcium trihydrate	4.000mg/1.000ml	2120000.0	5562
+4152341000033115	Simvastatin 40mg/5ml oral suspension	30482	1.3894411000001106e+16	Simvastatin 40mg/5ml oral suspension	Oral suspension	Oral	Simvastatin	8.000mg/1.000ml	2120000.0	9550
+4310841000033113	Colesevelam 625mg tablets	31637	4.22079110000011e+16	Colesevelam 625mg tablets	Tablet/ Oral Tablet	Oral	Colesevelam hydrochloride	625.000mg	2120000.0	579309
+4310941000033117	Cholestagel 625mg tablets (Neon Healthcare Ltd)	31638	1.2556311000001104e+16	Cholestagel 625mg tablets	Tablet/ Oral Tablet	Oral	Colesevelam hydrochloride	625.000mg		48644
+5711041000033117	Pravastatin 40mg/5ml oral suspension	41831	1.5534511000001108e+16	Pravastatin 40mg/5ml oral suspension	Oral suspension	Oral	Pravastatin sodium	8.000mg/1.000ml	2120000.0	428
+5817741000033114	Simvastatin 20mg/5ml oral suspension sugar free	42604	1.7369311000001104e+16	Simvastatin 20mg/5ml oral suspension sugar free	Oral suspension	Oral	Simvastatin	4.000mg/1.000ml	2120000.0	21867
+5817841000033116	Simvastatin 40mg/5ml oral suspension sugar free	42605	1.7429811000001102e+16	Simvastatin 40mg/5ml oral suspension sugar free	Oral suspension	Oral	Simvastatin	8.000mg/1.000ml	2120000.0	29522
+5888441000033115	Simvastatin 20mg/5ml oral solution	43173	1.3894211000001108e+16	Simvastatin 20mg/5ml oral solution	Oral solution	Oral	Simvastatin	4.000mg/1.000ml	2120000.0	5
+5888541000033119	Simvastatin 40mg/5ml oral solution	43174	1.3894311000001104e+16	Simvastatin 40mg/5ml oral solution	Oral solution	Oral	Simvastatin	8.000mg/1.000ml	2120000.0	134
+5897741000033110	Atorvastatin 10mg/5ml oral suspension	43259	1.4158711000001108e+16	Atorvastatin 10mg/5ml oral suspension	Oral suspension	Oral	Atorvastatin calcium trihydrate	2.000mg/1.000ml	2120000.0	315
+5897841000033117	Atorvastatin 10mg/5ml oral solution	43260	1.41586110000011e+16	Atorvastatin 10mg/5ml oral solution	Oral solution	Oral	Atorvastatin calcium trihydrate	2.000mg/1.000ml	2120000.0	1443
+5990541000033112	Atorvastatin 20mg/5ml oral solution	44069	1.40182110000011e+16	Atorvastatin 20mg/5ml oral solution	Oral solution	Oral	Atorvastatin calcium trihydrate	4.000mg/1.000ml	2120000.0	1874
+6468641000033113	Atorvastatin 10mg chewable tablets sugar free	47563	1.9722411000001104e+16	Atorvastatin 10mg chewable tablets sugar free	Chewable tablet	Oral	Atorvastatin calcium trihydrate	10.000mg	2120000.0	29403
+6468841000033114	Atorvastatin 20mg chewable tablets sugar free	47565	1.9722511000001104e+16	Atorvastatin 20mg chewable tablets sugar free	Chewable tablet	Oral	Atorvastatin calcium trihydrate	20.000mg	2120000.0	80409
+6469041000033110	Lipitor 10mg chewable tablets (Viatris UK Healthcare Ltd)	47567	1.9719311000001104e+16	Lipitor 10mg chewable tablets	Chewable tablet	Oral	Atorvastatin calcium trihydrate	10.000mg		2379
+6469141000033114	Lipitor 20mg chewable tablets (Viatris UK Healthcare Ltd)	47568	1.9719611000001108e+16	Lipitor 20mg chewable tablets	Chewable tablet	Oral	Atorvastatin calcium trihydrate	20.000mg		4211
+7861441000033110	Atorvastatin 30mg tablets	49183	2.0528511000001104e+16	Atorvastatin 30mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	30.000mg	2120000.0	36432
+7861541000033111	Atorvastatin 60mg tablets	49184	2.0528611000001104e+16	Atorvastatin 60mg tablets	Tablet/ Oral Tablet	Oral	Atorvastatin calcium trihydrate	60.000mg	2120000.0	81843
+8493841000033111	Pravastatin 5mg/5ml oral solution	53002	1.4957711000001104e+16	Pravastatin 5mg/5ml oral solution	Oral solution	Oral	Pravastatin sodium	1.000mg/1.000ml	2120000.0	106
+8886141000033119	Lomitapide 5mg capsules	54745	2.3604611000001104e+16	Lomitapide 5mg capsules	Capsule/ Oral capsule	Oral	Lomitapide mesylate	5.000mg	2120000.0	7
+8886241000033114	Lomitapide 10mg capsules	54746	2.36044110000011e+16	Lomitapide 10mg capsules	Capsule/ Oral capsule	Oral	Lomitapide mesylate	10.000mg	2120000.0	5
+10617841000033118	Evolocumab 140mg/1ml solution for injection pre-filled syringes	62239	3.0738111000001104e+16	Evolocumab 140mg/1ml solution for injection pre-filled syringes	Solution for injection	Subcutaneous	Evolocumab	140.000mg/1.000ml	2120000.0	27
+10617941000033114	Repatha 140mg/1ml solution for injection pre-filled syringes (Amgen Ltd)	62240	3.0664511000001104e+16	Repatha 140mg/1ml solution for injection pre-filled syringes	Solution for injection	Subcutaneous	Evolocumab	140.000mg/1.000ml		61
+10618041000033112	Evolocumab 140mg/1ml solution for injection pre-filled disposable devices	62241	3.0738011000001104e+16	Evolocumab 140mg/1ml solution for injection pre-filled disposable devices	Solution for injection	Subcutaneous	Evolocumab	140.000mg/1.000ml	2120000.0	3054
+10618141000033111	Repatha SureClick 140mg/1ml solution for injection pre-filled pens (Amgen Ltd)	62242	3.0663811000001104e+16	Repatha SureClick 140mg/1ml solution for injection pre-filled pens	Solution for injection	Subcutaneous	Evolocumab	140.000mg/1.000ml		2345
+10618641000033118	Pravastatin 5mg/5ml oral suspension	62245	1.4957811000001102e+16	Pravastatin 5mg/5ml oral suspension	Oral suspension	Oral	Pravastatin sodium	1.000mg/1.000ml	2120000.0	94
+10647041000033115	Alirocumab 75mg/1ml solution for injection pre-filled disposable devices	62482	3.0919311000001104e+16	Alirocumab 75mg/1ml solution for injection pre-filled disposable devices	Solution for injection	Subcutaneous	Alirocumab	75.000mg/1.000ml	2120000.0	1394
+10647141000033116	Alirocumab 150mg/1ml solution for injection pre-filled disposable devices	62483	3.0919211000001104e+16	Alirocumab 150mg/1ml solution for injection pre-filled disposable devices	Solution for injection	Subcutaneous	Alirocumab	150.000mg/1.000ml	2120000.0	953
+10647241000033111	Praluent 75mg/1ml solution for injection pre-filled pens (Sanofi)	62484	3.0840811000001108e+16	Praluent 75mg/1ml solution for injection pre-filled pens	Solution for injection	Subcutaneous	Alirocumab	75.000mg/1.000ml		715
+10647341000033118	Praluent 150mg/1ml solution for injection pre-filled pens (Sanofi)	62485	3.0841911000001104e+16	Praluent 150mg/1ml solution for injection pre-filled pens	Solution for injection	Subcutaneous	Alirocumab	150.000mg/1.000ml		742
+11241741000033119	Fenofibrate 145mg / Simvastatin 20mg tablets	64891	3.22342110000011e+16	Fenofibrate 145mg / Simvastatin 20mg tablets	Tablet/ Oral Tablet	Oral	Fenofibrate/ Simvastatin	145.000mg + 20.000mg	2120000.0	201
+11241841000033112	Fenofibrate 145mg / Simvastatin 40mg tablets	64892	3.2234311000001108e+16	Fenofibrate 145mg / Simvastatin 40mg tablets	Tablet/ Oral Tablet	Oral	Fenofibrate/ Simvastatin	145.000mg + 40.000mg	2120000.0	120
+12486541000033113	Cholesterol 2% / Simvastatin 2% cream	69521	3.5299511000001108e+16	Cholesterol 2% / Simvastatin 2% cream	Cream	Route of administration not applicable	Cholesterol/ Simvastatin	20.000mg/1.000gram + 20.000mg/1.000gram	13050200.0	36
+12688241000033113	Colestipol 1g tablets	70744	4.220801100000111e+16	Colestipol 1g tablets	Tablet/ Oral Tablet	Oral	Colestipol hydrochloride	1.000gram	2120000.0	191
+13302641000033114	Volanesorsen 285mg/1.5ml solution for injection pre-filled syringes	73192	3.76929110000011e+16	Volanesorsen 285mg/1.5ml solution for injection pre-filled syringes	Solution for injection	Subcutaneous	Volanesorsen sodium	190.000mg/1.000ml		8
+13302741000033117	Waylivra 285mg/1.5ml solution for injection pre-filled syringes (Swedish Orphan Biovitrum Ltd)	73193	3.76464110000011e+16	Waylivra 285mg/1.5ml solution for injection pre-filled syringes	Solution for injection	Subcutaneous	Volanesorsen sodium	190.000mg/1.000ml		1
+13742041000033111	Bempedoic acid 180mg tablets	75041	3.893151100000111e+16	Bempedoic acid 180mg tablets	Tablet/ Oral Tablet	Oral	Bempedoic acid	180.000mg	2120000.0	144724
+13742141000033110	Nilemdo 180mg tablets (Daiichi Sankyo UK Ltd)	75042	3.87548110000011e+16	Nilemdo 180mg tablets	Tablet/ Oral Tablet	Oral	Bempedoic acid	180.000mg		2359
+13742241000033115	Bempedoic acid 180mg / Ezetimibe 10mg tablets	75043	3.89314110000011e+16	Bempedoic acid 180mg / Ezetimibe 10mg tablets	Tablet/ Oral Tablet	Oral	Bempedoic acid/ Ezetimibe	180.000mg + 10.000mg	2120000.0	215229
+13742341000033113	Nustendi 180mg/10mg tablets (Daiichi Sankyo UK Ltd)	75044	3.875511100000111e+16	Nustendi 180mg/10mg tablets	Tablet/ Oral Tablet	Oral	Bempedoic acid/ Ezetimibe	180.000mg + 10.000mg		54192
+13806241000033113	Alirocumab 300mg/2ml solution for injection pre-filled disposable devices	75465	3.94947110000011e+16	Alirocumab 300mg/2ml solution for injection pre-filled disposable devices	Solution for injection	Subcutaneous	Alirocumab	150.000mg/1.000ml	2120000.0	171
+13806341000033115	Praluent 300mg/2ml solution for injection pre-filled pens (Sanofi)	75466	3.94796110000011e+16	Praluent 300mg/2ml solution for injection pre-filled pens	Solution for injection	Subcutaneous	Alirocumab	150.000mg/1.000ml		49
+13860741000033115	Rosuvastatin 5mg capsules	75878	3.98326110000011e+16	Rosuvastatin 5mg capsules	Capsule/ Oral capsule	Oral	Rosuvastatin calcium	5.000mg	2120000.0	10893
+13860841000033113	Rosuvastatin 10mg capsules	75879	3.98323110000011e+16	Rosuvastatin 10mg capsules	Capsule/ Oral capsule	Oral	Rosuvastatin calcium	10.000mg	2120000.0	10525
+13860941000033117	Rosuvastatin 20mg capsules	75880	3.98324110000011e+16	Rosuvastatin 20mg capsules	Capsule/ Oral capsule	Oral	Rosuvastatin calcium	20.000mg	2120000.0	7986
+13861041000033110	Rosuvastatin 40mg capsules	75881	3.98325110000011e+16	Rosuvastatin 40mg capsules	Capsule/ Oral capsule	Oral	Rosuvastatin calcium	40.000mg	2120000.0	2868
+13889441000033116	Inclisiran 284mg/1.5ml solution for injection pre-filled syringes	76047	3.94951110000011e+16	Inclisiran 284mg/1.5ml solution for injection pre-filled syringes	Solution for injection	Subcutaneous	Inclisiran sodium	189.000mg/1.000ml	2120000.0	49902
+13889541000033115	Leqvio 284mg/1.5ml solution for injection pre-filled syringes (Novartis Pharmaceuticals UK Ltd)	76048	3.949431100000111e+16	Leqvio 284mg/1.5ml solution for injection pre-filled syringes	Solution for injection	Subcutaneous	Inclisiran sodium	189.000mg/1.000ml		2303
+13948141000033117	Vazkepa 998mg capsules (Recordati Pharmaceuticals Ltd)	76526	4.02373110000011e+16	Vazkepa 998mg capsules	Capsule/ Oral capsule	Oral	Icosapent ethyl	998.000mg		10715
+14021741000033118	Atorvastatin 20mg/5ml oral suspension sugar free	76988	4.05732110000011e+16	Atorvastatin 20mg/5ml oral suspension sugar free	Oral suspension	Oral	Atorvastatin calcium trihydrate	4.000mg/1.000ml	2120000.0	7555
+14079441000033111	Rosuvastatin 15mg tablets	77426	4.09172110000011e+16	Rosuvastatin 15mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	15.000mg	2120000.0	11423
+14079541000033112	Rosuvastatin 30mg tablets	77427	4.09173110000011e+16	Rosuvastatin 30mg tablets	Tablet/ Oral Tablet	Oral	Rosuvastatin calcium	30.000mg	2120000.0	3781
+14417741000033111	Evinacumab 345mg/2.3ml solution for infusion vials	79116	4.26556110000011e+16	Evinacumab 345mg/2.3ml solution for infusion vials	Solution for infusion	Intravenous	Evinacumab	150.000mg/1.000ml	2120000.0	2
+14944641000033117	Rosuvastatin 10mg/5ml oral solution sugar free	80213	4.50775110000011e+16	Rosuvastatin 10mg/5ml oral solution sugar free	Oral solution	Oral	Rosuvastatin calcium	2.000mg/1.000ml		54
+15442041000033113	Atorvastatin 80mg/5ml oral suspension	80652	3.46823110000011e+16	Atorvastatin 80mg/5ml oral suspension	Oral suspension	Oral	Atorvastatin calcium trihydrate	16.000mg/1.000ml	2120000.0	16
+15468041000033115	Rosuvastatin 5mg orodispersible tablets sugar free	80829	4.51947110000011e+16	Rosuvastatin 5mg orodispersible tablets sugar free	Orodispersible tablet	Oral	Rosuvastatin calcium	5.000mg		18
+15468141000033116	Rosuvastatin 10mg orodispersible tablets sugar free	80830	4.51946110000011e+16	Rosuvastatin 10mg orodispersible tablets sugar free	Orodispersible tablet	Oral	Rosuvastatin calcium	10.000mg		20

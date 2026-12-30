@@ -1,0 +1,48 @@
+prodcodeid	term	original_row_index	dmdid	ProductName	Formulation	RouteOfAdministration	DrugSubstanceName	SubstanceStrength	BNFChapter	DrugIssues
+82841000033117	Aspirin 300mg dispersible tablets	750	3.96952110000011e+16	Aspirin 300mg dispersible tablets	Dispersible tablet/	Oral	Aspirin	300.000mg	4070100.0	2514856
+82941000033113	Aspirin 75mg dispersible tablets	751	4.22918110000011e+16	Aspirin 75mg dispersible tablets	Dispersible tablet	Oral	Aspirin	75.000mg	2090000.0	172701263
+83041000033115	Aspirin 75mg gastro-resistant tablets	752	4.22919110000011e+16	Aspirin 75mg gastro-resistant tablets	Gastro-resistant tablet	Oral	Aspirin	75.000mg	2090000.0	40439597
+83141000033116	Aspirin 300mg gastro-resistant tablets	753	4.22915110000011e+16	Aspirin 300mg gastro-resistant tablets	Gastro-resistant tablet	Oral	Aspirin	300.000mg	4070100.0	2756154
+84441000033114	Aspirin 300mg modified-release tablets	766	4558011000001103.0	Aspirin 300mg modified-release tablets	Modified-release tablet	Oral	Aspirin	300.000mg	4070100.0	8517
+86641000033119	Aspirin 300mg tablets	787	4.22917110000011e+16	Aspirin 300mg tablets	Tablet/ Oral Tablet	Oral	Aspirin	300.000mg	4070100.0	1115471
+87041000033110	Aspirin 75mg tablets	791	4.22920110000011e+16	Aspirin 75mg tablets	Tablet/ Oral Tablet	Oral	Aspirin	75.000mg	2090000.0	30155043
+447141000033112	Dipyridamole 10mg/2ml solution for injection ampoules	4035	3.60698110000011e+16	Dipyridamole 10mg/2ml solution for injection ampoules	Solution for injection	Intravenous	Dipyridamole	5.000mg/1.000ml	2090000.0	156
+454141000033119	Dipyridamole 200mg modified-release capsules	4097	3.90208110000011e+16	Dipyridamole 200mg modified-release capsules	Modified-release capsule	Oral	Dipyridamole	200.000mg	2090000.0	5890800
+469641000033119	Dipyridamole 100mg tablets	4243	4.22939110000011e+16	Dipyridamole 100mg tablets	Tablet/ Oral Tablet	Oral	Dipyridamole	100.000mg	2090000.0	1061871
+469741000033111	Dipyridamole 25mg tablets	4244	4.22940110000011e+16	Dipyridamole 25mg tablets	Tablet/ Oral Tablet	Oral	Dipyridamole	25.000mg	2090000.0	185746
+1583541000033113	Clopidogrel 75mg tablets	14053	3.96891110000011e+16	Clopidogrel 75mg tablets	Tablet/ Oral Tablet	Oral	Clopidogrel	75.000mg	2090000.0	59080174
+1667041000033119	Plavix 75mg tablets (Sanofi)	14618	454611000001104.0	Plavix 75mg tablets	Tablet/ Oral Tablet	Oral	Clopidogrel	75.000mg		208208
+1728341000033118	Dipyridamole 50mg/5ml oral suspension sugar free	15119	3.60700110000011e+16	Dipyridamole 50mg/5ml oral suspension sugar free	Oral suspension	Oral	Dipyridamole	10.000mg/1.000ml	2090000.0	56649
+2013341000033115	Aspirin 300mg suppositories	17648	4.22916110000011e+16	Aspirin 300mg suppositories	Suppository	Rectal	Aspirin	300.000mg	4070100.0	508
+2013441000033114	Aspirin 150mg suppositories	17649	4.229141100000111e+16	Aspirin 150mg suppositories	Suppository	Rectal	Aspirin	150.000mg	4070100.0	1777
+2085241000033111	Aspirin powder	18226	5145711000001107.0	Aspirin powder	Not applicable	Route of administration not applicable	Aspirin	1.000mg/1.000mg	4070100.0	440
+2759441000033119	Cilostazol 100mg tablets	22613	4.22929110000011e+16	Cilostazol 100mg tablets	Tablet/ Oral Tablet	Oral	Cilostazol	100.000mg	2060400.0	178076
+3160741000033110	Dipyridamole 200mg modified-release / Aspirin 25mg capsules	25995	3.606991100000111e+16	Dipyridamole 200mg modified-release / Aspirin 25mg capsules	Modified-release capsule	Oral	Aspirin/ Dipyridamole	25.000mg + 200.000mg	2090000.0	503020
+3162041000033113	Aspirin 75mg / Isosorbide mononitrate 60mg modified-release tablets	26008	3.59031110000011e+16	Aspirin 75mg / Isosorbide mononitrate 60mg modified-release tablets	Modified-release tablet	Oral	Aspirin/ Isosorbide mononitrate	75.000mg + 60.000mg	2060100.0	6255
+3162141000033112	Aspirin 150mg / Isosorbide mononitrate 60mg modified-release tablets	26009	3.5903011000001104e+16	Aspirin 150mg / Isosorbide mononitrate 60mg modified-release tablets	Modified-release tablet	Oral	Aspirin/ Isosorbide mononitrate	150.000mg + 60.000mg	2060100.0	2272
+3836841000033119	Aspirin 900mg / Metoclopramide 10mg oral powder sachets sugar free	27799	4.20996110000011e+16	Aspirin 900mg / Metoclopramide 10mg oral powder sachets sugar free	Powder for oral solution/ Powder	Oral	Aspirin DL-Lysine/ Metoclopramide hydrochloride	900.000mg + 10.000mg	4070401.0	33061
+3849841000033110	Aspirin 500mg / Papaveretum 7.71mg dispersible tablets sugar free	27898	3.96953110000011e+16	Aspirin 500mg / Papaveretum 7.71mg dispersible tablets sugar free	Dispersible tablet/	Oral	Aspirin/ Papaveretum	500.000mg + 7.710mg	4070100.0	585
+3866741000033119	Cilostazol 50mg tablets	28050	4.22930110000011e+16	Cilostazol 50mg tablets	Tablet/ Oral Tablet	Oral	Cilostazol	50.000mg	2060400.0	32285
+3934341000033112	Aspirin 500mg / Codeine 8mg dispersible tablets sugar free	28630	4956111000001107.0	Aspirin 500mg / Codeine 8mg dispersible tablets sugar free	Dispersible tablet/	Oral	Aspirin/ Codeine phosphate	500.000mg + 8.000mg	4070100.0	2606
+4519641000033119	Clopidogrel 300mg tablets	32945	4.22931110000011e+16	Clopidogrel 300mg tablets	Tablet/ Oral Tablet	Oral	Clopidogrel hydrogen sulfate	300.000mg	2090000.0	3274
+4519741000033111	Plavix 300mg tablets (Sanofi)	32946	1.36635110000011e+16	Plavix 300mg tablets	Tablet/ Oral Tablet	Oral	Clopidogrel hydrogen sulfate	300.000mg		41
+4956441000033110	Prasugrel 5mg tablets	36330	3.97029110000011e+16	Prasugrel 5mg tablets	Tablet/ Oral Tablet	Oral	Prasugrel	5.000mg	2090000.0	45784
+4956541000033111	Prasugrel 10mg tablets	36331	3.97028110000011e+16	Prasugrel 10mg tablets	Tablet/ Oral Tablet	Oral	Prasugrel	10.000mg	2090000.0	464917
+5020341000033117	Dipyridamole 200mg/5ml oral suspension	36932	8456311000001107.0	Dipyridamole 200mg/5ml oral suspension	Oral suspension	Oral	Dipyridamole	40.000mg/1.000ml	2090000.0	1318
+5052341000033115	Dipyridamole 100mg/5ml oral suspension	37247	8456511000001101.0	Dipyridamole 100mg/5ml oral suspension	Oral suspension	Oral	Dipyridamole	20.000mg/1.000ml	2090000.0	3776
+5401541000033119	Dipyridamole 250mg/5ml oral solution	40097	8456211000001104.0	Dipyridamole 250mg/5ml oral solution	Oral solution	Oral	Dipyridamole	50.000mg/1.000ml	2090000.0	14
+5889941000033115	Dipyridamole 100mg/5ml oral solution	43185	8456611000001102.0	Dipyridamole 100mg/5ml oral solution	Oral solution	Oral	Dipyridamole	20.000mg/1.000ml	2090000.0	383
+5992041000033118	Dipyridamole 200mg/5ml oral solution	44083	8456411000001100.0	Dipyridamole 200mg/5ml oral solution	Oral solution	Oral	Dipyridamole	40.000mg/1.000ml	2090000.0	398
+6059341000033111	Ticagrelor 90mg tablets	44604	4.22988110000011e+16	Ticagrelor 90mg tablets	Tablet/ Oral Tablet	Oral/ Gastroenteral	Ticagrelor	90.000mg	2090000.0	1894076
+6122841000033118	Clopidogrel 75mg/5ml oral suspension	45041	8426611000001103.0	Clopidogrel 75mg/5ml oral suspension	Oral suspension	Oral	Clopidogrel hydrogen sulfate	15.000mg/1.000ml	2090000.0	4390
+8031441000033112	Clopidogrel 1mg/ml oral suspension	50441	1.87479110000011e+16	Clopidogrel 1mg/ml oral suspension	Oral suspension	Oral	Clopidogrel hydrogen sulfate	1.000mg/1.000ml	2090000.0	2454
+8300741000033118	Clopidogrel 4mg oral powder sachets	52524	2.2342711000001108e+16	Clopidogrel 4mg oral powder sachets	 Oral powder/ Powder	Oral	Clopidogrel hydrogen sulfate	4.000mg	2090000.0	101
+8301241000033117	Clopidogrel 75mg/5ml oral solution	52529	2.2402511000001104e+16	Clopidogrel 75mg/5ml oral solution	Oral solution	Oral	Clopidogrel hydrogen sulfate	15.000mg/1.000ml	2090000.0	16620
+10024941000033116	Bisoprolol 5mg / Aspirin 75mg capsules	60152	2.8365711000001104e+16	Bisoprolol 5mg / Aspirin 75mg capsules	Capsule/ Oral capsule	Oral	Aspirin/ Bisoprolol fumarate	75.000mg + 5.000mg	2040000.0	9
+10025041000033116	Bisoprolol 5mg / Aspirin 100mg capsules	60153	2.8365611000001108e+16	Bisoprolol 5mg / Aspirin 100mg capsules	Capsule/ Oral capsule	Oral	Aspirin/ Bisoprolol fumarate	100.000mg + 5.000mg	2040000.0	5
+10025241000033112	Bisoprolol 10mg / Aspirin 100mg capsules	60154	2.8365311000001104e+16	Bisoprolol 10mg / Aspirin 100mg capsules	Capsule/ Oral capsule	Oral	Aspirin/ Bisoprolol fumarate	100.000mg + 10.000mg	2040000.0	6
+11072641000033113	Dipyridamole 200mg/5ml oral suspension sugar free	64395	3.1948811000001108e+16	Dipyridamole 200mg/5ml oral suspension sugar free	Oral suspension	Oral	Dipyridamole	40.000mg/1.000ml	2090000.0	354
+11422441000033119	Ticagrelor 60mg tablets	65116	3.2472211000001104e+16	Ticagrelor 60mg tablets	Tablet/ Oral Tablet	Oral/ Gastroenteral	Ticagrelor	60.000mg	2090000.0	141930
+12371041000033112	Ticagrelor 90mg orodispersible tablets sugar free	68712	3.4713411000001108e+16	Ticagrelor 90mg orodispersible tablets sugar free	Orodispersible tablet	Oral	Ticagrelor	90.000mg	2090000.0	6652
+13283841000033111	Clopidogrel 25mg/5ml oral suspension	73047	1.6072911000001108e+16	Clopidogrel 25mg/5ml oral suspension	Oral suspension	Oral	Clopidogrel hydrogen sulfate	5.000mg/1.000ml	2090000.0	531
+13862341000033115	Aspirin 325mg / Caffeine 15mg tablets	75894	8985811000001103.0	Aspirin 325mg / Caffeine 15mg tablets	Tablet/ Oral Tablet	Oral	Aspirin/ Caffeine	325.000mg + 15.000mg	4070100.0	83
