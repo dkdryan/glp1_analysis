@@ -1,0 +1,614 @@
+medcodeid	term	Bidulka_term	Source	Observations_jun24	old_2021	new_2024
+405339016	Cerebrovascular accident	stroke and cerebrovascular accident unspecified	Both	1085587	1	1
+605501000006117	CVA unspecified	cva unspecified	Both	542832	1	1
+605491000006113	CVA - Cerebrovascular accident	cva - cerebrovascular accident unspecified	Both	231667	1	1
+395780010	Cerebral infarction	cerebral infarction nos	Both	227398	1	1
+481028017	Subarachnoid haemorrhage		Exeter	188760	1	1
+809421000006116	History of cerebrovascular accident	h/o: cva/stroke	Both	164457	1	1
+605461000006117	CVA - cerebrovascular accident due to cerebral artery occlusion	cva - cerebral artery occlusion	Both	157875	1	1
+1222398015	Cerebral arterial occlusion	cerebral arterial occlusion	Both	135859	1	1
+5010981000006119	Stroke		Exeter	120370	1	1
+122401000006115	Stroke unspecified	stroke unspecified	Both	106167	1	1
+744901000006114	Intracerebral haemorrhage (ICH)		Exeter	90849	1	1
+300370010	Left sided CVA	left sided cva	Both	78674	1	1
+300371014	Right sided CVA	right sided cva	Both	72951	1	1
+411518010	H/O: CVA	h/o: cva	Both	57754	1	1
+605471000006112	Cerebral hemorrhage	cva - cerebrovascular accid due to intracerebral haemorrhage	Both	52166	1	1
+158118014	Cerebellar infarction	cerebellar infarction	Both	43459	1	1
+2476091017	H/O: stroke	h/o: stroke	Both	39652	1	1
+451133011	Left sided cerebral infarction	left sided cerebral infarction	Both	39398	1	1
+451134017	Right sided cerebral infarction	right sided cerebral infarction	Both	34828	1	1
+122371000006118	Cerebral haemorrhage		Exeter	34375	1	1
+122361000006113	Stroke due to cerebral arterial occlusion	stroke due to cerebral arterial occlusion	Both	32950	1	1
+118689010	Cerebral thrombosis	cerebral thrombosis	Both	26709	1	1
+299342019	Lacunar infarction	[x]other lacunar syndromes	Both	22820	1	1
+884521000006115	Stroke/CVA - undefined	stroke/cva - undefined	Both	22208	1	1
+300298011	Intracranial haemorrhage		Exeter	18014	1	1
+1227591017	[V]Personal history of stroke	[v]personal history of stroke	Both	17793	1	1
+218511000000117	Infarction - cerebral	infarction - cerebral	Both	15807	1	1
+502878012	Cerebellar haemorrhage		Exeter	11601	1	1
+2474651019	Infarction of basal ganglia	infarction of basal ganglia	Both	11360	1	1
+884531000006117	Stroke	stroke	Both	10794	1	1
+300366019	Cerebellar stroke syndrome	cerebellar stroke syndrome	Both	9538	1	1
+524511000006116	Brainstem stroke syndrome	brain stem stroke syndrome	Both	9176	1	1
+4778181000006119	Left sided cerebral hemisphere cerebrovascular accident		Exeter	9119	1	1
+6990981000006114	Ischaemic stroke		Exeter	8522	1	1
+300362017	Middle cerebral artery syndrome	middle cerebral artery syndrome	Both	7829	1	1
+4778201000006118	Right sided cerebral hemisphere cerebrovascular accident		Exeter	7552	1	1
+125470015	Cerebral embolism	cerebral embolism	Both	7263	1	1
+543141000006110	Cerebrl infarctn due/unspcf occlusn or sten/cerebrl artrs	cerebrl infarctn due/unspcf occlusn or sten/cerebrl artrs	Both	5466	1	1
+300277011	Intracerebral haemorrhage, intraventricular		Exeter	4886	1	1
+524541000006117	Brain stem infarction	brainstem infarction	Both	4810	1	1
+300321011	Cerebral infarction due to thrombosis of cerebral arteries	cerebral infarction due to thrombosis of cerebral arteries	Both	4425	1	1
+5011091000006110	Partial anterior cerebral circulation infarction		Exeter	4367	1	1
+300287010	Intracerebral haemorrhage NOS		Exeter	4264	1	1
+503791000006114	Basal ganglia haemorrhage		Exeter	3787	1	1
+300257016	Subarachnoid haemorrhage NOS		Exeter	3616	1	1
+808111000006110	H/O subarachnoid haemorrhage		Exeter	3467	1	1
+300364016	Posterior cerebral artery syndrome	posterior cerebral artery syndrome	Both	3465	1	1
+5011131000006112	Posterior cerebral circulation infarction		Exeter	3241	1	1
+300312010	Cerebral infarct due to thrombosis of precerebral arteries	cerebral infarct due to thrombosis of precerebral arteries	Both	3175	1	1
+501622012	Perinatal intraventricular haemorrhage		Exeter	3103	1	1
+300943012	Cerebral artery occlusion	[x]occlusion and stenosis of other cerebral arteries	Both	2947	1	1
+300941014	[X]Other cerebral infarction	[x]other cerebral infarction	Both	2884	1	1
+5582311000006110	Occipital cerebral infarction		Exeter	2820	1	1
+503469016	Pontine haemorrhage		Exeter	2786	1	1
+106392017	Basilar artery syndrome		Exeter	2505	1	1
+300363010	Anterior cerebral artery syndrome	anterior cerebral artery syndrome	Both	2382	1	1
+123511000006114	Subarachnoid haemorrhage from middle cerebral artery		Exeter	2081	1	1
+402929011	Subarachnoid haemorrhage following injury without open intracranial wound		Exeter	1963	1	1
+345655015	Pure motor lacunar syndrome	pure motor lacunar syndrome	Both	1926	1	1
+300309012	Vertebral artery occlusion	vertebral artery occlusion	Both	1847	1	1
+9912271000006112	Cerebellar stroke		Exeter	1759	1	1
+8044481000006118	Ischaemic stroke without coma		Exeter	1741	1	1
+300322016	Cerebral infarction due to embolism of cerebral arteries	cerebral infarction due to embolism of cerebral arteries	Both	1735	1	1
+5011051000006116	Total anterior cerebral circulation infarction		Exeter	1705	1	1
+300242011	Ruptured berry aneurysm		Exeter	1684	1	1
+300290016	Other and unspecified intracranial haemorrhage		Exeter	1574	1	1
+300939013	Cerebral haemorrhage		Exeter	1518	1	1
+542261000006114	Cerebral infarction due to occlusion of precerebral artery	cereb infarct due unsp occlus/stenos precerebr arteries	Both	1485	1	1
+123481000006118	Subarachnoid haemorrhage from anterior communicating artery		Exeter	1465	1	1
+496232015	Internal capsule haemorrhage		Exeter	1440	1	1
+130375018	Lateral medullary syndrome	lateral medullary syndrome	Both	1347	1	1
+451371010	H/O: Stroke in last year	h/o: stroke in last year	Both	1264	1	1
+300313017	Cerebral infarction due to embolism of precerebral arteries	cerebral infarction due to embolism of precerebral arteries	Both	1257	1	1
+748941000006115	Left sided intracerebral haemorrhage, unspecified		Exeter	1252	1	1
+1227592012	[V]Personal history of cerebrovascular accident (CVA)	[v]personal history of cerebrovascular accident (cva)	Both	1201	1	1
+345675012	Lobar cerebral haemorrhage		Exeter	1197	1	1
+884421000006119	Cerebral haemorrhage		Exeter	1034	1	1
+660111000006117	Nontraumatic extradural haemorrhage		Exeter	1027	1	1
+163261000006119	Right sided intracerebral haemorrhage, unspecified		Exeter	1014	1	1
+300303013	Basilar artery occlusion	basilar artery occlusion	Both	992	1	1
+7054171000006115	Acute lacunar infarction		Exeter	955	1	1
+345650013	Brainstem infarction NOS	brainstem infarction nos	Both	953	1	1
+5011471000006116	Posterior circulation stroke of uncertain pathology		Exeter	941	1	1
+542251000006112	Cerebral infarction due to cerebral venous thrombosis, non-pyogenic	cereb infarct due cerebral venous thrombosis, nonpyogenic	Both	897	1	1
+6348301000006119	Embolic stroke		Exeter	865	1	1
+5011411000006113	Thalamic haemorrhage		Exeter	849	1	1
+495394013	Cortical haemorrhage		Exeter	842	1	1
+12223101000006118	Intracerebral haemorrhage		Exeter	801	1	1
+345658018	Pure sensory lacunar syndrome	pure sensory lacunar syndrome	Both	797	1	1
+123521000006118	Subarachnoid haemorrhage from posterior communicating artery		Exeter	779	1	1
+5011041000006118	Anterior cerebral circulation infarction		Exeter	733	1	1
+123441000006112	Subarachnoid haemorrh from intracranial artery, unspecif		Exeter	703	1	1
+300395011	Occlusion and stenosis of middle cerebral artery	occlusion and stenosis of middle cerebral artery	Both	689	1	1
+5967391000006111	Multiple lacunar infarcts		Exeter	663	1	1
+744921000006116	Intracerebral haemorrhage in hemisphere, unspecified		Exeter	635	1	1
+1212072018	Occlusive stroke	occlusive stroke	Both	559	1	1
+391042012	Subarachnoid haemorrhage following injury		Exeter	529	1	1
+300956017	[X]Intracerebral haemorrhage in hemisphere, unspecified		Exeter	466	1	1
+5011291000006119	Haemorrhagic cerebral infarction		Exeter	446	1	1
+123491000006115	Subarachnoid haemorrhage from basilar artery		Exeter	434	1	1
+5011461000006111	Anterior circulation stroke of uncertain pathology		Exeter	420	1	1
+370701000006118	[X]Cerebrl infarctn due/unspcf occlusn or sten/cerebrl artrs	[x]cerebrl infarctn due/unspcf occlusn or sten/cerebrl artrs	Both	410	1	1
+5583061000006119	Subarachnoid haemorrhage from anterior communicating artery aneurysm		Exeter	399	1	1
+542831000006116	Cerebral embolus	cerebral embolus	Both	391	1	1
+57341000006119	Wallenberg's syndrome	wallenberg syndrome	Both	360	1	1
+300936018	[X]Other subarachnoid haemorrhage		Exeter	326	1	1
+3818181000006114	Lacunar infarct		Exeter	298	1	1
+5518041000006112	Spontaneous subarachnoid haemorrhage		Exeter	264	1	1
+320853015	Other cerebral haemorrhage following injury		Exeter	233	1	1
+3508964014	Cerebrovascular accident due to thrombus of left middle cerebral artery		Exeter	232	1	1
+6846141000006118	Cardioembolic stroke		Exeter	224	1	1
+370661000006114	[X]Cereb infarct due unsp occlus/stenos precerebr arteries	[x]cereb infarct due unsp occlus/stenos precerebr arteries	Both	221	1	1
+5583021000006113	Subarachnoid haemorrhage from middle cerebral artery aneurysm		Exeter	219	1	1
+884451000006111	Cerebral haemorrhage NOS		Exeter	216	1	1
+4777881000006112	Intracerebral haemorrhage, multiple localised		Exeter	214	1	1
+5011161000006115	Lacunar stroke		Exeter	214	1	1
+5583081000006112	Subarachnoid haemorrhage from posterior communicating artery aneurysm		Exeter	207	1	1
+5011191000006111	Pure motor lacunar infarction		Exeter	204	1	1
+428181000006115	Subarachnoid hemorrhage		Exeter	184	1	1
+746571000006116	Intracerebral haemorrhage, multiple localized		Exeter	171	1	1
+300399017	Occlusion and stenosis of cerebellar arteries	occlusion and stenosis of cerebellar arteries	Both	167	1	1
+3508961018	Cerebrovascular accident due to thrombus of right middle cerebral artery		Exeter	163	1	1
+5011451000006114	Stroke of uncertain pathology		Exeter	163	1	1
+605481000006110	CVA - cerebrovascular accident in the puerperium	cva - cerebrovascular accident in the puerperium	Both	158	1	1
+13909901000006119	Cerebral ischaemic stroke co-occurrent with subarachnoid haemorrhage		Exeter	157	0	1
+3505637014	Occlusion of left middle cerebral artery		Exeter	153	1	1
+3509794017	Cerebrovascular accident due to occlusion of left middle cerebral artery		Exeter	148	1	1
+300276019	External capsule haemorrhage		Exeter	139	1	1
+300398013	Occlusion and stenosis of posterior cerebral artery	occlusion and stenosis of posterior cerebral artery	Both	137	1	1
+7071901000006111	Thalamic infarction		Exeter	134	1	1
+12761901000006117	Subarachnoid hemorrhage		Exeter	132	1	1
+3508955016	Cerebrovascular accident due to thrombus of basilar artery		Exeter	130	1	1
+7855631000006111	Cerebral ischaemic stroke due to small artery occlusion		Exeter	128	1	1
+6348291000006115	Thrombotic stroke		Exeter	123	1	1
+5011141000006119	Posterior cerebral circulation stroke		Exeter	120	1	1
+123381000006110	Subarachnoid haemorrhage following injury with open intracranial wound, with no loss of consciousness		Exeter	119	1	1
+5011211000006112	Pure sensory lacunar infarction		Exeter	117	1	1
+14014251000006116	Cerebrovascular accident due to occlusion of bilateral pontine arteries		Exeter	117	0	1
+5011111000006118	Partial anterior cerebral circulation stroke		Exeter	116	1	1
+345639010	Infarction - precerebral	infarction - precerebral	Both	112	1	1
+3505639012	Occlusion of right middle cerebral artery		Exeter	112	1	1
+6990991000006112	Ischemic stroke		Exeter	111	1	1
+3509810017	Cerebrovascular accident due to occlusion of right middle cerebral artery		Exeter	110	1	1
+4540691000006112	History of subarachnoid haemorrhage		Exeter	108	1	1
+884431000006116	Extradural haemorrhage		Exeter	106	1	1
+12223121000006111	ICH - intracerebral haemorrhage		Exeter	103	1	1
+300935019	[X]Subarachnoid haemorrhage from other intracranial arteries		Exeter	101	1	1
+7067291000006113	Infarction of medulla oblongata		Exeter	101	1	1
+2622631000006114	Intrapontine haemorrhage		Exeter	97	1	1
+4056931000006116	Brain stem haemorrhage		Exeter	93	1	1
+5011121000006114	PACS - Partial anterior cerebral circulation stroke		Exeter	91	1	1
+13909881000006116	Cerebral ischaemic stroke due to global hypoperfusion with watershed infarct		Exeter	86	0	1
+884481000006115	Vertebral artery occluded	vertebral artery occluded	Both	84	1	1
+7378271000006116	Intracranial haemorrhage following injury		Exeter	82	1	1
+3507383012	Spontaneous haemorrhage of cortical intracerebral hemisphere		Exeter	75	1	1
+300253017	Subarachnoid haemorrhage from vertebral artery		Exeter	74	1	1
+300396012	Occlusion and stenosis of anterior cerebral artery	occlusion and stenosis of anterior cerebral artery	Both	69	1	1
+7598981000006119	Cerebral infarction due to embolism of middle cerebral artery		Exeter	69	1	1
+3509790014	Cerebrovascular accident due to occlusion of right posterior cerebral artery		Exeter	66	1	1
+300244012	Subarachnoid haemorrhage from carotid siphon and bifurcation		Exeter	62	1	1
+13718621000006117	History of cerebrovascular accident due to ischaemia		Exeter	61	0	1
+13909861000006114	Cerebral ischaemic stroke due to dissection of artery		Exeter	60	0	1
+35801000006116	Other cerebral h'ge after injury no open intracranial wound		Exeter	56	1	1
+5011071000006114	Total anterior cerebral circulation stroke		Exeter	56	1	1
+5589641000006112	Intracerebellar and posterior fossa haemorrhage		Exeter	55	1	1
+884461000006113	Basilar artery occluded	basilar artery occluded	Both	54	1	1
+7515281000006115	Multiple lacunar infarcts		Exeter	52	1	1
+2871271000006114	Intraventricular haemorrhage		Exeter	51	1	1
+5011241000006111	Lacunar ataxic hemiparesis		Exeter	51	1	1
+5011351000006119	Posterior cerebral circulation haemorrhagic infarction		Exeter	49	1	1
+320735017	Subarachnoid haemorrhage following injury with open intracranial wound		Exeter	46	1	1
+483988011	Bulbar haemorrhage		Exeter	46	1	1
+267321000006114	Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction		Exeter	45	1	1
+267311000006118	Occlusion and stenosis of multiple and bilateral cerebral arteries	occlusion+stenosis of multiple and bilat cerebral arteries	Both	43	1	1
+12223111000006115	Intracerebral hemorrhage		Exeter	42	1	1
+2832651000006111	Subcortical haemorrhage		Exeter	41	1	1
+3777981000006119	Posterior inferior cerebellar artery syndrome		Exeter	40	1	1
+480952017	Perinatal subarachnoid haemorrhage		Exeter	40	1	1
+5011081000006112	TACS - Total anterior cerebral circulation stroke		Exeter	40	1	1
+7071911000006114	Thalamic stroke		Exeter	40	1	1
+5011581000006119	Subarachnoid haemorrhage due to ruptured aneurysm		Exeter	38	1	1
+3778021000006116	LMS - Lateral medullary syndrome		Exeter	35	1	1
+5597281000006110	Ruptured cerebral arteriovenous malformation		Exeter	35	1	1
+426231000006114	[X]Sequelae of other nontraumatic intracranial haemorrhage		Exeter	33	1	1
+5011101000006116	PACI - Partial anterior cerebral circulation infarction		Exeter	33	1	1
+884501000006113	Cerebral A. occlusion NOS		Exeter	33	1	1
+320897016	Other cerebral haemorrhage following injury NOS		Exeter	30	1	1
+316519019	Subarachnoid haemorrhage due to birth injury		Exeter	29	1	1
+3508962013	Stroke due to thrombus of right middle cerebral artery		Exeter	27	1	1
+5011171000006110	LACI - Lacunar infarction		Exeter	27	1	1
+5011431000006119	Lacunar haemorrhage		Exeter	26	1	1
+2841141000006111	SAH - Subarachnoid haemorrhage		Exeter	25	1	1
+3508965010	Stroke due to thrombus of left middle cerebral artery		Exeter	24	1	1
+9875951000006117	Cerebrovascular accident due to right carotid artery stenosis		Exeter	23	1	1
+3509799010	Cerebrovascular accident due to occlusion of left posterior cerebral artery		Exeter	22	1	1
+13717171000006112	Cerebrovascular accident due to stenosis of bilateral carotid arteries		Exeter	22	0	1
+3505651014	Occlusion of left posterior cerebral artery		Exeter	20	1	1
+5597521000006114	Ruptured aneurysm of anterior communicating artery		Exeter	20	1	1
+3505653012	Occlusion of right posterior cerebral artery		Exeter	19	1	1
+3441831000006111	Progressing stroke		Exeter	18	1	1
+5011061000006119	TACI - Total anterior cerebral circulation infarction		Exeter	18	1	1
+8031281000006118	Cerebral infarction due to stenosis of carotid artery		Exeter	18	1	1
+9875961000006115	Cerebrovascular accident due to left carotid artery stenosis		Exeter	18	1	1
+3510963013	Lacunar ataxic hemiparesis of left dominant side		Exeter	17	1	1
+7599001000006116	Cerebral infarction due to thrombosis of middle cerebral artery		Exeter	17	1	1
+3510961010	Lacunar ataxic hemiparesis of right dominant side		Exeter	16	1	1
+3508958019	Cerebrovascular accident due to thrombus of right carotid artery		Exeter	15	1	1
+5011231000006118	Pure sensorimotor lacunar infarction		Exeter	15	1	1
+5058411000006114	Ruptured cerebral aneurysm		Exeter	14	1	1
+5518071000006116	SAH - Spontaneous subarachnoid haemorrhage		Exeter	14	1	1
+5011331000006114	Anterior cerebral circulation haemorrhagic infarction		Exeter	13	1	1
+2871261000006119	Intraventricular hemorrhage		Exeter	12	1	1
+3508952018	Cerebrovascular accident due to thrombus of left carotid artery		Exeter	12	1	1
+2622651000006119	Pontine hemorrhage		Exeter	11	1	1
+3509792018	Cerebrovascular accident due to occlusion of left carotid artery		Exeter	11	1	1
+7855711000006113	Stroke co-occurrent with migraine		Exeter	11	1	1
+3636133016	Cerebrovascular accident due to occlusion of right middle cerebral artery by embolus		Exeter	10	1	1
+5597491000006112	Ruptured aneurysm of middle cerebral artery		Exeter	10	1	1
+8045741000006119	Nontraumatic intraparenchymal cerebral haemorrhage		Exeter	10	1	1
+3533574016	Spontaneous intracranial haemorrhage		Exeter	9	1	1
+3636136012	Cerebrovascular accident due to occlusion of left middle cerebral artery by embolus		Exeter	9	1	1
+4777861000006119	Intracerebral haemorrhage with intraventricular haemorrhage		Exeter	9	1	1
+6837051000006119	Basal ganglion stroke		Exeter	9	1	1
+14014281000006112	Cerebrovascular accident due to stenosis of bilateral vertebral arteries		Exeter	9	0	1
+411416011	Stroke in the puerperium	stroke in the puerperium	Both	8	1	1
+4777811000006117	Basal ganglia hemorrhage		Exeter	8	1	1
+12223131000006114	ICH - intracerebral hemorrhage		Exeter	7	1	1
+307879017	Puerperal cerebrovascular disorder unspecified		Exeter	7	1	1
+3509817019	Left hemispheric cerebellar artery embolism with stroke		Exeter	7	1	1
+7703601000006113	Post stroke pain		Exeter	7	1	1
+9875641000006111	Cerebrovascular accident due to right carotid artery occlusion		Exeter	7	1	1
+13718601000006110	History of embolic cerebrovascular accident		Exeter	7	0	1
+123411000006113	Subarachnoid h'ge inj no open intracran wnd+no loss consc		Exeter	6	1	1
+2520541000006112	Intracranial hemorrhage		Exeter	6	1	1
+2871241000006118	Ventricular haemorrhage		Exeter	6	1	1
+3636969013	Occlusion of right middle cerebral artery by embolus		Exeter	6	1	1
+5011421000006117	Thalamic hemorrhage		Exeter	6	1	1
+5597571000006110	Ruptured aneurysm of posterior communicating artery		Exeter	6	1	1
+123391000006113	Subarachnoid h'ge inj no open intracran wnd+<1hr loss consc		Exeter	5	1	1
+2841151000006113	SAH - Subarachnoid hemorrhage		Exeter	5	1	1
+307880019	Puerperal cerebrovascular disorder - delivered		Exeter	5	1	1
+3508956015	Stroke due to basilar artery thrombus		Exeter	5	1	1
+3636143018	Cerebrovascular accident due to occlusion of left cerebellar artery by embolus		Exeter	5	1	1
+5583101000006116	Subarachnoid haemorrhage from basilar artery aneurysm		Exeter	5	1	1
+5649201000006113	Extension of cerebrovascular accident		Exeter	5	1	1
+7572391000006114	Perimesencephalic subarachnoid hemorrhage		Exeter	5	1	1
+30981000006112	Oth cerebral h'ge inj no open intracran wnd+unspec consc		Exeter	4	1	1
+3509781019	Cerebrovascular accident due to occlusion of right cerebellar artery		Exeter	4	1	1
+3533575015	Spontaneous intracranial hemorrhage		Exeter	4	1	1
+3533578018	Nontraumatic intracranial haemorrhage		Exeter	4	1	1
+4056951000006111	Brainstem haemorrhage		Exeter	4	1	1
+4057031000006117	Brain stem infarct		Exeter	4	1	1
+6837061000006117	Basal ganglion infarct		Exeter	4	1	1
+7572381000006111	Perimesencephalic subarachnoid haemorrhage		Exeter	4	1	1
+123431000006119	Subarachnoid h'ge inj no open intracran wound + unspec consc		Exeter	3	1	1
+2832661000006113	Subcortical hemorrhage		Exeter	3	1	1
+307884011	Puerperal cerebrovascular disorder NOS		Exeter	3	1	1
+3509769018	Cerebrovascular accident due to occlusion of left cerebellar artery		Exeter	3	1	1
+35791000006117	Other cerebral h'ge after injury + open intracranial wound		Exeter	3	1	1
+3636141016	Cerebrovascular accident due to occlusion of right cerebellar artery by embolus		Exeter	3	1	1
+3719851000006116	Cerebellar hemorrhage		Exeter	3	1	1
+5582971000006117	Subarachnoid haemorrhage from multiple aneurysms		Exeter	3	1	1
+5582991000006116	Subarachnoid haemorrhage from anterior cerebral artery aneurysm		Exeter	3	1	1
+5597291000006113	AVM - Ruptured cerebral arteriovenous malformation		Exeter	3	1	1
+7991141000006110	Occlusion of cerebral artery with stroke		Exeter	3	1	1
+13718641000006112	History of ischaemic stroke		Exeter	3	0	1
+13909871000006119	Cerebral ischaemic stroke due to aortic arch embolism		Exeter	3	0	1
+123311000006115	Subarach h'ge inj no open intracran wnd + concussion unspec		Exeter	2	1	1
+123351000006119	Subarachnoid h'ge inj + open intracran wnd+concussion unspec		Exeter	2	1	1
+200591000006119	Puerperal cerebrovascular disorder - delivered with postnatal complication		Exeter	2	1	1
+3509777019	Cerebrovascular accident due to occlusion of left pontine artery		Exeter	2	1	1
+3510959018	Lacunar ataxic hemiparesis of left nondominant side		Exeter	2	1	1
+3636970014	Occlusion of left middle cerebral artery by embolus		Exeter	2	1	1
+4056941000006114	Brain stem hemorrhage		Exeter	2	1	1
+4057041000006110	Brain stem stroke		Exeter	2	1	1
+4057051000006112	Infarction of brain stem		Exeter	2	1	1
+5011181000006113	LI - Lacunar infarction		Exeter	2	1	1
+5583041000006118	Subarachnoid haemorrhage from posterior cerebral artery aneurysm		Exeter	2	1	1
+5583121000006114	Subarachnoid haemorrhage from posterior inferior cerebellar artery aneurysm		Exeter	2	1	1
+5597331000006118	Angiogram-negative subarachnoid haemorrhage		Exeter	2	1	1
+5597481000006114	Ruptured aneurysm of anterior cerebral artery		Exeter	2	1	1
+5597651000006116	Ruptured internal carotid-posterior communicating artery zone aneurysm		Exeter	2	1	1
+5974521000006116	History of stroke in last year		Exeter	2	1	1
+7571431000006113	Deep hemispheric haemorrhage		Exeter	2	1	1
+7951271000006116	Haemorrhage of medulla oblongata		Exeter	2	1	1
+8089851000006116	Nontraumatic intracerebral haemorrhage		Exeter	2	1	1
+13909891000006118	Cerebral ischaemic stroke due to hypercoagulable state		Exeter	2	0	1
+123331000006114	Subarach h'ge inj no open intracran wnd+LOC unspec duration		Exeter	1	1	1
+123361000006117	Subarachnoid h'ge inj + open intracran wound + unspec consc		Exeter	1	1	1
+123421000006117	Subarachnoid h'ge inj no open intracran wound + 1-24hr LOC		Exeter	1	1	1
+200621000006117	Puerperal cerebrovascular disorder with antenatal complication		Exeter	1	1	1
+200631000006119	Puerperal cerebrovascular disorder with postnatal complication		Exeter	1	1	1
+2832671000006118	Subcortical cerebral haemorrhage		Exeter	1	1	1
+2841161000006110	Subarachnoid intracranial haemorrhage		Exeter	1	1	1
+2841171000006115	Subarachnoid intracranial hemorrhage		Exeter	1	1	1
+3346051000006110	Internal capsule hemorrhage		Exeter	1	1	1
+3510551014	History of hemorrhagic stroke with residual deficit		Exeter	1	1	1
+3636139017	Cerebrovascular accident due to occlusion of left posterior cerebral artery by embolus		Exeter	1	1	1
+3687811000006118	Cerebral hemisphere haemorrhage		Exeter	1	1	1
+3719861000006119	Haemorrhagic cerebellum		Exeter	1	1	1
+3728451000006116	Cerebral arterial embolism		Exeter	1	1	1
+4777871000006114	Intracerebral hemorrhage with intraventricular hemorrhage		Exeter	1	1	1
+4777981000006117	Occlusion of basilar artery		Exeter	1	1	1
+5011301000006118	Hemorrhagic cerebral infarction		Exeter	1	1	1
+5011371000006112	Massive supratentorial cerebral haemorrhage		Exeter	1	1	1
+5011571000006117	Subarachnoid hemorrhage due to ruptured arteriovenous malformation		Exeter	1	1	1
+5518061000006111	Spontaneous subarachnoid hemorrhage		Exeter	1	1	1
+5518101000006114	Nontraumatic subarachnoid intracranial hemorrhage		Exeter	1	1	1
+5589651000006114	Intracerebellar and posterior fossa hemorrhage		Exeter	1	1	1
+5597601000006115	Ruptured aneurysm of basilar artery		Exeter	1	1	1
+7703591000006117	Pain following cerebrovascular accident		Exeter	1	1	1
+7855641000006118	Cerebral ischemic stroke due to small artery occlusion		Exeter	1	1	1
+7863741000006115	Cerebral ischemic stroke due to stenosis of extracranial large artery		Exeter	1	1	1
+8046951000006114	Cerebral infarction due to carotid artery occlusion		Exeter	1	1	1
+8090471000006119	Cerebral infarction due to stenosis of precerebral artery		Exeter	1	1	1
+8211961000006117	History of cerebellar stroke		Exeter	1	1	1
+989201000006117	Cerebral haemorrhage		Exeter	1	1	1
+989211000006119	Cerebral haemorrhage NOS		Exeter	1	1	1
+13718611000006113	History of embolic stroke		Exeter	1	0	1
+11843931000006117	Cerebrovascular accident due to stenosis of right carotid artery		Exeter		1	0
+11843941000006110	Cerebrovascular accident due to stenosis of left carotid artery		Exeter		1	0
+11865051000006118	Cerebrovascular accident due to occlusion of right carotid artery		Exeter		1	0
+11878511000006113	Cerebrovascular accident due to occlusion of cerebral artery		Exeter		1	0
+11903571000006110	Stroke due to intracerebral haemorrhage		Exeter		1	0
+11919571000006110	[X]Other intracerebral haemorrhage		Exeter		1	0
+11923791000006114	Subarachnoid hemorrhage following injury without open intracranial wound		Exeter		1	0
+12222971000006119	Occlusion of precerebral artery		Exeter		1	0
+123281000006117	Subarachnoid haemorrhage following injury with open intracranial wound AND prolonged loss of consciousness (more than 24 hours) AND return to pre-existing conscious level		Exeter		1	0
+123291000006119	Subarachnoid haemorrhage following injury with open intracranial wound AND prolonged loss of consciousness (more than 24 hours) without return to pre-existing conscious level		Exeter		1	0
+123301000006118	Subarach h'ge inj + open intracran wnd+LOC unspec duration		Exeter		1	0
+123321000006111	Subarach h'ge inj no open intracran wnd+>24hrs LOC-restored		Exeter		1	0
+123341000006116	Subarachnoid haemorrhage following injury with open intracranial wound AND moderate loss of consciousness (1-24 hours)		Exeter		1	0
+123371000006112	Subarachnoid haemorrhage following injury with open intracranial wound AND brief loss of consciousness (less than one hour)		Exeter		1	0
+123401000006110	Subarachnoid h'ge inj no open intracran wnd+>24 LOC+recovery		Exeter		1	0
+12722481000006116	Right sided intracerebral haemorrhage, unspecified		Exeter		1	0
+12758611000006110	Right sided intracerebral hemorrhage, unspecified		Exeter		1	0
+12762021000006116	Cerebral hemorrhage		Exeter		1	0
+13031191000006112	Cerebral hemorrhage		Exeter		1	0
+2622641000006116	Intrapontine hemorrhage		Exeter		1	0
+2818821000006111	Occlusion of cerebral artery		Exeter		1	0
+2832681000006115	Subcortical cerebral hemorrhage		Exeter		1	0
+2836981000006110	Perinatal subarachnoid hemorrhage		Exeter		1	0
+2836991000006113	Subarachnoid hemorrhage from any perinatal cause		Exeter		1	0
+2837001000006117	Subarachnoid haemorrhage from any perinatal cause		Exeter		1	0
+2837011000006119	Perinatal intracranial subarachnoid haemorrhage		Exeter		1	0
+2837021000006110	Perinatal intracranial subarachnoid hemorrhage		Exeter		1	0
+2837471000006118	Meningeal haemorrhage		Exeter		1	0
+2837481000006115	Meningeal hemorrhage		Exeter		1	0
+2871251000006116	Ventricular hemorrhage		Exeter		1	0
+2950231000006111	Subarachnoid haemorrhage following injury without open intracranial wound		Exeter		1	0
+2962821000006118	Occlusion of precerebral artery		Exeter		1	0
+3027211000006117	Haemorrhage due to ruptured congenital cerebral aneurysm		Exeter		1	0
+3027221000006113	Hemorrhage due to ruptured congenital cerebral aneurysm		Exeter		1	0
+3027231000006111	Hemorrhage due to ruptured berry aneurysm		Exeter		1	0
+3027241000006118	Haemorrhage due to ruptured berry aneurysm		Exeter		1	0
+3184041000006115	Cerebromeningeal haemorrhage		Exeter		1	0
+3184051000006118	Cerebromeningeal hemorrhage		Exeter		1	0
+3203191000006110	Vertebral artery obstruction		Exeter		1	0
+3299621000006119	Cortical hemorrhage		Exeter		1	0
+3507311016	Occlusion of bilateral vertebral arteries		Exeter		1	0
+3507312011	Occlusion of both vertebral arteries		Exeter		1	0
+3507382019	Spontaneous hemorrhage of cortical intracerebral hemisphere		Exeter		1	0
+3507384018	Nontraumatic hemispheric cortical intracerebral hemorrhage		Exeter		1	0
+3507385017	Nontraumatic hemispheric cortical intracerebral haemorrhage		Exeter		1	0
+3507425016	Cerebrovascular accident due to stenosis of right vertebral artery		Exeter		1	0
+3507427012	Cerebrovascular accident due to stenosis of left vertebral artery		Exeter		1	0
+3508953011	Stroke due to thrombus of left carotid artery		Exeter		1	0
+3508959010	Stroke due to thrombus of right carotid artery		Exeter		1	0
+3509775010	Cerebrovascular accident due to right vertebral artery occlusion		Exeter		1	0
+3509779016	Cerebrovascular accident due to occlusion of left vertebral artery		Exeter		1	0
+3509783016	Cerebrovascular accident due to occlusion of right pontine artery		Exeter		1	0
+3510549010	History of hemorrhagic cerebrovascular accident with residual deficit		Exeter		1	0
+3510550010	History of haemorrhagic cerebrovascular accident with residual deficit		Exeter		1	0
+3510552019	History of haemorrhagic stroke with residual deficit		Exeter		1	0
+3510965018	Lacunar ataxic hemiparesis of right nondominant side		Exeter		1	0
+3511249016	Nontraumatic haemorrhage of subarachnoid space from left posterior communicating artery		Exeter		1	0
+3511250016	Nontraumatic hemorrhage of subarachnoid space from left posterior communicating artery		Exeter		1	0
+3511251017	Spontaneous haemorrhage of subarachnoid space from left posterior communicating artery		Exeter		1	0
+3511252012	Spontaneous hemorrhage of subarachnoid space from left posterior communicating artery		Exeter		1	0
+3511254013	Nontraumatic haemorrhage of subarachnoid space from right posterior communicating artery		Exeter		1	0
+3511255014	Spontaneous hemorrhage of subarachnoid space from right posterior communicating artery		Exeter		1	0
+3511256010	Nontraumatic hemorrhage of subarachnoid space from right posterior communicating artery		Exeter		1	0
+3511257018	Spontaneous haemorrhage of subarachnoid space from right posterior communicating artery		Exeter		1	0
+3511277013	Spontaneous hemorrhage of subarachnoid space from basilar artery		Exeter		1	0
+3511278015	Spontaneous haemorrhage of subarachnoid space from basilar artery		Exeter		1	0
+3511279011	Nontraumatic hemorrhage of subarachnoid space from basilar artery		Exeter		1	0
+3511280014	Nontraumatic haemorrhage of subarachnoid space from basilar artery		Exeter		1	0
+3511282018	Spontaneous hemorrhage of subarachnoid space from intracranial artery		Exeter		1	0
+3511283011	Spontaneous haemorrhage of subarachnoid space from intracranial artery		Exeter		1	0
+3511284017	Nontraumatic hemorrhage of subarachnoid space from intracranial artery		Exeter		1	0
+3511285016	Nontraumatic haemorrhage of subarachnoid space from intracranial artery		Exeter		1	0
+3513216018	Occlusion of left cerebellar artery		Exeter		1	0
+3513218017	Occlusion of right cerebellar artery		Exeter		1	0
+3515793014	Cerebrovascular accident due to occlusion of right vertebral artery		Exeter		1	0
+3533577011	Nontraumatic intracranial hemorrhage		Exeter		1	0
+3636137015	Cerebrovascular accident due to occlusion of right posterior cerebral artery by embolus		Exeter		1	0
+3636973011	Occlusion of left cerebellar artery by embolus		Exeter		1	0
+3636975016	Occlusion of right cerebellar artery by embolus		Exeter		1	0
+3637000018	Occlusion of right posterior cerebral artery by embolus		Exeter		1	0
+3637002014	Occlusion of left posterior cerebral artery by embolus		Exeter		1	0
+3662311000006113	Thrombosis of cerebral arteries		Exeter		1	0
+3662321000006117	Cerebral arterial thrombosis		Exeter		1	0
+3687821000006114	Cerebral hemisphere hemorrhage		Exeter		1	0
+3719871000006114	Hemorrhagic cerebellum		Exeter		1	0
+4056961000006113	Brainstem hemorrhage		Exeter		1	0
+4540671000006111	H/O subarachnoid hemorrhage		Exeter		1	0
+4540681000006114	History of subarachnoid hemorrhage		Exeter		1	0
+4777701000006111	Ruptured saccular aneurysm		Exeter		1	0
+4777721000006118	Subarachnoid hemorrhage from carotid siphon and bifurcation		Exeter		1	0
+4777741000006113	Subarachnoid hemorrhage from vertebral artery		Exeter		1	0
+4777751000006110	Intracranial subarachnoid hemorrhage from vertebral artery		Exeter		1	0
+4777761000006112	Intracranial subarachnoid haemorrhage from vertebral artery		Exeter		1	0
+4777831000006111	External capsule hemorrhage		Exeter		1	0
+4777851000006116	Intracerebral hemorrhage, intraventricular		Exeter		1	0
+4777891000006110	Intracerebral hemorrhage, multiple localized		Exeter		1	0
+4777971000006115	Basilar artery obstruction		Exeter		1	0
+5011021000006113	Cerebrovascular accident due to cerebral artery occlusion		Exeter		1	0
+5011311000006115	Haemorrhagic stroke		Exeter		1	0
+5011321000006111	Hemorrhagic stroke		Exeter		1	0
+5011341000006116	Anterior cerebral circulation hemorrhagic infarction		Exeter		1	0
+5011361000006117	Posterior cerebral circulation hemorrhagic infarction		Exeter		1	0
+5011381000006110	Massive supratentorial cerebral hemorrhage		Exeter		1	0
+5011401000006110	Lobar cerebral hemorrhage		Exeter		1	0
+5011441000006112	Lacunar hemorrhage		Exeter		1	0
+5011561000006112	Subarachnoid haemorrhage due to ruptured arteriovenous malformation		Exeter		1	0
+5011591000006116	Subarachnoid hemorrhage due to ruptured aneurysm		Exeter		1	0
+5011601000006112	SAH - Subarachnoid hemorrhage from ruptured aneurysm		Exeter		1	0
+5011611000006110	SAH - Subarachnoid haemorrhage from ruptured aneurysm		Exeter		1	0
+5011621000006119	Intracranial subarachnoid hemorrhage due to ruptured aneurysm		Exeter		1	0
+5011631000006116	Intracranial subarachnoid haemorrhage due to ruptured aneurysm		Exeter		1	0
+5518051000006114	SAH - Spontaneous subarachnoid hemorrhage		Exeter		1	0
+5518081000006118	Spontaneous intracranial subarachnoid haemorrhage		Exeter		1	0
+5518091000006115	Spontaneous intracranial subarachnoid hemorrhage		Exeter		1	0
+5518111000006112	Nontraumatic subarachnoid intracranial haemorrhage		Exeter		1	0
+5560161000006111	Intracerebral hemorrhage (ICH)		Exeter		1	0
+5582981000006119	Subarachnoid hemorrhage from multiple aneurysms		Exeter		1	0
+5583001000006115	Subarachnoid hemorrhage from anterior cerebral artery aneurysm		Exeter		1	0
+5583031000006111	Subarachnoid hemorrhage from middle cerebral artery aneurysm		Exeter		1	0
+5583051000006116	Subarachnoid hemorrhage from posterior cerebral artery aneurysm		Exeter		1	0
+5583071000006114	Subarachnoid hemorrhage from anterior communicating artery aneurysm		Exeter		1	0
+5583091000006110	Subarachnoid hemorrhage from posterior communicating artery aneurysm		Exeter		1	0
+5583111000006118	Subarachnoid hemorrhage from basilar artery aneurysm		Exeter		1	0
+5583131000006112	Subarachnoid hemorrhage from posterior inferior cerebellar artery aneurysm		Exeter		1	0
+5583141000006119	Subarachnoid haemorrhage from carotid artery aneurysm		Exeter		1	0
+5583151000006117	Subarachnoid hemorrhage from carotid artery aneurysm		Exeter		1	0
+5597341000006111	Angiogram-negative subarachnoid hemorrhage		Exeter		1	0
+5597351000006113	Angiogram-negative intracranial subarachnoid hemorrhage		Exeter		1	0
+5597361000006110	Angiogram-negative intracranial subarachnoid haemorrhage		Exeter		1	0
+5597511000006118	Ruptured aneurysm of posterior cerebral artery		Exeter		1	0
+5597611000006117	Ruptured aneurysm of posterior inferior cerebellar artery		Exeter		1	0
+5597641000006118	Ruptured internal carotid-anterior communicating artery zone aneurysm		Exeter		1	0
+5597661000006119	Ruptured internal carotid bifurcation aneurysm		Exeter		1	0
+5649211000006111	Extension of stroke		Exeter		1	0
+5649221000006115	CVA - Extension of cerebrovascular accident		Exeter		1	0
+6593111000006115	Nontraumatic extradural hemorrhage		Exeter		1	0
+6593121000006111	Nontraumatic epidural haemorrhage		Exeter		1	0
+6593131000006114	Nontraumatic epidural hemorrhage		Exeter		1	0
+6593141000006116	Nontraumatic extradural intracranial hemorrhage		Exeter		1	0
+6593151000006119	Nontraumatic extradural intracranial haemorrhage		Exeter		1	0
+6907881000006118	Hemorrhagic stroke monitoring		Exeter		1	0
+7052011000006119	Non-traumatic intracerebral ventricular haemorrhage		Exeter		1	0
+7052021000006110	Non-traumatic intracerebral ventricular hemorrhage		Exeter		1	0
+7067301000006114	Medulla oblongata stroke		Exeter		1	0
+7085851000006110	History of cerebral haemorrhage		Exeter		1	0
+7085861000006112	History of cerebral hemorrhage		Exeter		1	0
+7096021000006119	History of haemorrhage into ventricle of brain		Exeter		1	0
+7096031000006116	History of ventricular hemorrhage		Exeter		1	0
+7096041000006114	History of hemorrhage into ventricle of brain		Exeter		1	0
+7096051000006111	History of intraventricular haemorrhage		Exeter		1	0
+7096061000006113	History of intraventricular hemorrhage		Exeter		1	0
+7096071000006118	History of ventricular haemorrhage		Exeter		1	0
+7100261000006114	History of cardioembolic stroke		Exeter		1	0
+7112631000006117	History of cerebrovascular accident without residual deficits		Exeter		1	0
+7135051000006117	History of occlusion of cerebral artery		Exeter		1	0
+7184511000006118	History of occlusion of cerebral artery without cerebral infarction		Exeter		1	0
+7232811000006116	History of cerebrovascular accident with residual deficit		Exeter		1	0
+7251251000006113	Infarct of cerebrum due to iatrogenic cerebrovascular accident		Exeter		1	0
+7377671000006118	Haemorrhage into subarachnoid space of neuraxis		Exeter		1	0
+7377681000006115	Hemorrhage into subarachnoid space of neuraxis		Exeter		1	0
+7378281000006118	Intracranial hemorrhage following injury		Exeter		1	0
+7522031000006111	History of cerebrovascular accident in last eight weeks		Exeter		1	0
+7571421000006110	Deep hemispheric cerebral haemorrhage		Exeter		1	0
+7571441000006115	Deep hemispheric cerebral hemorrhage		Exeter		1	0
+7571451000006118	Deep hemispheric hemorrhage		Exeter		1	0
+7571741000006112	Subarachnoid haemorrhage from vertebral artery aneurysm		Exeter		1	0
+7571751000006114	Subarachnoid hemorrhage from vertebral artery aneurysm		Exeter		1	0
+7703611000006111	Post CVA (cerebrovascular accident) pain		Exeter		1	0
+7741501000006118	Cerebrovascular accident during surgery		Exeter		1	0
+7741511000006115	CVA (cerebrovascular accident) during surgery		Exeter		1	0
+7855651000006116	Cerebral ischaemic stroke due to intracranial large artery atherosclerosis		Exeter		1	0
+7855661000006119	Cerebral ischemic stroke due to intracranial large artery atherosclerosis		Exeter		1	0
+7855671000006114	Cerebral ischaemic stroke due to extracranial large artery atherosclerosis		Exeter		1	0
+7855681000006112	Cerebral ischemic stroke due to extracranial large artery atherosclerosis		Exeter		1	0
+7855731000006119	Migraine-induced stroke		Exeter		1	0
+7863711000006119	Cerebral ischaemic stroke due to occlusion of extracranial large artery		Exeter		1	0
+7863721000006110	Cerebral ischemic stroke due to occlusion of extracranial large artery		Exeter		1	0
+7863731000006113	Cerebral ischaemic stroke due to stenosis of extracranial large artery		Exeter		1	0
+7865721000006111	Ischaemic stroke without residual deficits		Exeter		1	0
+7865731000006114	Ischemic stroke without residual deficits		Exeter		1	0
+7951281000006118	Hemorrhage of medulla oblongata		Exeter		1	0
+7955241000006114	Multifocal cerebral infarction due to and following procedure on cardiovascular system		Exeter		1	0
+8015121000006118	Cerebral infarction due to occlusion of basilar artery		Exeter		1	0
+8015131000006115	Cerebral infarction due to vertebral artery occlusion		Exeter		1	0
+8030701000006114	History of parietal cerebrovascular accident		Exeter		1	0
+8031211000006113	History of lacunar cerebrovascular accident		Exeter		1	0
+8037251000006117	History of thrombotic stroke without residual deficits		Exeter		1	0
+8037261000006115	History of haemorrhagic cerebrovascular accident without residual deficits		Exeter		1	0
+8037271000006110	History of hemorrhagic cerebrovascular accident without residual deficits		Exeter		1	0
+8037281000006113	History of embolic stroke without deficits		Exeter		1	0
+8044331000006114	History of haemorrhagic stroke with hemiparesis		Exeter		1	0
+8044341000006116	History of hemorrhagic stroke with hemiparesis		Exeter		1	0
+8044361000006117	History of haemorrhagic stroke with hemiplegia		Exeter		1	0
+8044371000006112	History of hemorrhagic stroke with hemiplegia		Exeter		1	0
+8044411000006113	Spontaneous cerebral haemorrhage with compression of brain		Exeter		1	0
+8044421000006117	Compression of brain co-occurrent and due to spontaneous cerebral hemorrhage		Exeter		1	0
+8044431000006119	Spontaneous cerebral hemorrhage with compression of brain		Exeter		1	0
+8044441000006112	Compression of brain co-occurrent and due to spontaneous cerebral haemorrhage		Exeter		1	0
+8044461000006111	Ischaemic stroke with coma		Exeter		1	0
+8044471000006116	Ischemic stroke with coma		Exeter		1	0
+8044491000006115	Ischemic stroke without coma		Exeter		1	0
+8044541000006113	Nontraumatic subarachnoid haemorrhage with brain compression		Exeter		1	0
+8044551000006110	Compression of brain co-occurrent and due to nontraumatic subarachnoid haemorrhage		Exeter		1	0
+8044561000006112	Compression of brain co-occurrent and due to nontraumatic subarachnoid hemorrhage		Exeter		1	0
+8044571000006117	Nontraumatic subarachnoid hemorrhage with brain compression		Exeter		1	0
+8044621000006119	History of ischaemic stroke without residual deficits		Exeter		1	0
+8044631000006116	History of ischemic stroke without residual deficits		Exeter		1	0
+8044801000006113	History of ischaemic cerebrovascular accident with residual deficit		Exeter		1	0
+8044811000006111	History of ischemic cerebrovascular accident with residual deficit		Exeter		1	0
+8044821000006115	History of embolic stroke with deficits		Exeter		1	0
+8045251000006112	Spontaneous cerebellar haemorrhage		Exeter		1	0
+8045261000006114	Spontaneous cerebellar hemorrhage		Exeter		1	0
+8045751000006117	Spontaneous intraparenchymal cerebral haemorrhage		Exeter		1	0
+8045761000006115	Spontaneous intraparenchymal cerebral hemorrhage		Exeter		1	0
+8045771000006110	Nontraumatic intraparenchymal cerebral hemorrhage		Exeter		1	0
+8089821000006113	Spontaneous cerebral haemorrhage		Exeter		1	0
+8089831000006111	Spontaneous cerebral hemorrhage		Exeter		1	0
+8089841000006118	Nontraumatic intracerebral hemorrhage		Exeter		1	0
+8090421000006115	Cerebral infarction due to vertebral artery stenosis		Exeter		1	0
+8211971000006112	History of stroke of cerebellum		Exeter		1	0
+8211981000006110	History of nontraumatic ruptured cerebral aneurysm		Exeter		1	0
+2729551000000111	Cerebral infarction due to occlusion of cerebral artery		Exeter		1	0
+2729571000000119	Cerebral infarction due to stenosis of cerebral artery		Exeter		1	0
+2901571000006113	Completed stroke		Exeter		1	0
+2954611000006112	Pars basalis haemorrhage		Exeter		1	0
+2954621000006116	Basilar hemorrhage		Exeter		1	0
+2954631000006118	Basilar haemorrhage		Exeter		1	0
+2954641000006111	Pars basalis hemorrhage		Exeter		1	0
+4193641000006111	Nonparalytic stroke		Exeter		1	0
+4270361000006116	Paralytic stroke		Exeter		1	0
+5009091000006112	Infarction of optic radiation		Exeter		1	0
+5898461000006119	Cerebellar haematoma		Exeter		1	0
+5898471000006114	Cerebellar hematoma		Exeter		1	0
+5912811000006111	Infarction of visual cortex		Exeter		1	0
+6431861000006113	Periventricular haemorrhagic venous infarct		Exeter		1	0
+6431871000006118	Periventricular hemorrhagic venous infarct		Exeter		1	0
+7134241000006113	Intraparenchymal haematoma of brain		Exeter		1	0
+7134251000006110	Intraparenchymal hematoma of brain		Exeter		1	0
+7363341000006119	Intraparenchymal haemorrhage of brain		Exeter		1	0
+7363351000006117	Intraparenchymal hemorrhage of brain		Exeter		1	0
+7386801000006119	Haemorrhage in globus pallidus		Exeter		1	0
+7386811000006116	Pallidal hemorrhage		Exeter		1	0
+7386821000006112	Pallidal haemorrhage		Exeter		1	0
+7386831000006110	Hemorrhage in globus pallidus		Exeter		1	0
+7386841000006117	Haemorrhage in caudate nucleus		Exeter		1	0
+7386851000006115	Hemorrhage in caudate nucleus		Exeter		1	0
+7386861000006118	Haemorrhage in putamen		Exeter		1	0
+7386871000006113	Hemorrhage in putamen		Exeter		1	0
+7572361000006118	Non-aneurysmal subarachnoid intracranial haemorrhage		Exeter		1	0
+7572371000006113	Non-aneurysmal subarachnoid intracranial hemorrhage		Exeter		1	0
+7572401000006111	Convexal subarachnoid haemorrhage		Exeter		1	0
+7572411000006114	Convexal subarachnoid hemorrhage		Exeter		1	0
+7586101000006114	Non-aneurysmal perimesencephalic subarachnoid haemorrhage		Exeter		1	0
+7586111000006112	Non-aneurysmal perimesencephalic subarachnoid hemorrhage		Exeter		1	0
+7834261000006115	Focal haemorrhagic contusion of cerebrum		Exeter		1	0
+7834271000006110	Focal hemorrhagic contusion of cerebrum		Exeter		1	0
+7839991000006115	Silent cerebral infarct		Exeter		1	0
+8221321000006118	Stroke and TIA		Exeter		1	0
+264499015	stroke monitoring	stroke monitoring	Bidulka			
+1160471000000111	stroke 6 month review	stroke 6 month review	Bidulka			
+149571000006118	sequelae of stroke,not specfd as h'morrhage or infarction	sequelae of stroke,not specfd as h'morrhage or infarction	Bidulka			
+1573101000006112	cerebral infarction with haemorrhagic transformation	cerebral infarction with haemorrhagic transformation	Bidulka			
+1576261000006112	cause of death- cerebral infarct	cause of death- cerebral infarct	Bidulka			
+1726581000006116	central post-stroke pain	central post-stroke pain	Bidulka			
+1773371000006117	cerebrovascular accident care plan	cerebrovascular accident care plan	Bidulka			
+1780304018	stroke/cva annual review	stroke/cva annual review	Bidulka			
+1863321000006113	referral by stroke nurse specialist	referral by stroke nurse specialist	Bidulka			
+1994761000006112	referral to stroke rehabilitation service	referral to stroke rehabilitation service	Bidulka			
+2008521000006110	referral to community stroke service	referral to community stroke service	Bidulka			
+2008601000006116	discharge from community stroke service	discharge from community stroke service	Bidulka			
+2115821000000118	stroke self-management plan review	stroke self-management plan review	Bidulka			
+2118011000000114	stroke self-management plan agreed	stroke self-management plan agreed	Bidulka			
+2126181000000114	stroke annual review	stroke annual review	Bidulka			
+2127781000000110	stroke initial post discharge review	stroke initial post discharge review	Bidulka			
+2436731000000112	old cerebral infarction on imaging	old cerebral infarction on imaging	Bidulka			
+300310019	multiple and bilateral precerebral arterial occlusion	multiple and bilateral precerebral arterial occlusion	Bidulka			
+300311015	other precerebral artery occlusion	other precerebral artery occlusion	Bidulka			
+300314011	precerebral artery occlusion nos	precerebral artery occlusion nos	Bidulka			
+300345010	multiple and bilateral precerebral artery syndromes	multiple and bilateral precerebral artery syndromes	Bidulka			
+300411016	sequelae of cerebral infarction	sequelae of cerebral infarction	Bidulka			
+300942019	[x]occlusion and stenosis of other precerebral arteries	[x]occlusion and stenosis of other precerebral arteries	Bidulka			
+371641000000112	delivery of rehabilitation for stroke	delivery of rehabilitation for stroke	Bidulka			
+395777014	precerebral arterial occlusion	precerebral arterial occlusion	Bidulka			
+413750011	central post-stroke pain	central post-stroke pain	Bidulka			
+426321000006116	[x]sequelae of stroke,not specfd as h'morrhage or infarction	[x]sequelae of stroke,not specfd as h'morrhage or infarction	Bidulka			
+449935012	admission to stroke unit	admission to stroke unit	Bidulka			
+5960821000006117	referral to stroke service	referral to stroke service	Bidulka			
+841051000006113	cereb autosom dominant arteriop subcort infarcts leukoenceph	cereb autosom dominant arteriop subcort infarcts leukoenceph	Bidulka			
+907581000006119	[rfc] stroke/cva	[rfc] stroke/cva	Bidulka			
+907591000006116	[rfc] stroke	[rfc] stroke	Bidulka			
+908801000006114	[rfc] stroke	[rfc] stroke	Bidulka			
+909171000006115	[rfc] cva	[rfc] cva	Bidulka			
+966981000006112	ref to multidisciplinary stroke function improvement service	ref to multidisciplinary stroke function improvement service	Bidulka			
+968341000006116	annual stroke/cva blood test	annual stroke/cva blood test	Bidulka			

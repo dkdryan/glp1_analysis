@@ -1,0 +1,193 @@
+medcodeid	term
+8462331000006116	Abscess of intestine co-occurrent and due to chronic ulcerative pancolitis
+8462351000006111	Complication due to chronic ulcerative pancolitis
+8462371000006118	Fistula of intestine due to chronic ulcerative pancolitis
+8462391000006117	Intestinal obstruction due to chronic ulcerative pancolitis
+8462411000006117	Rectal haemorrhage due to chronic ulcerative pancolitis
+8462421000006113	Rectal hemorrhage due to chronic ulcerative pancolitis
+8462441000006118	Abscess of intestine co-occurrent and due to chronic ulcerative proctitis
+8462461000006119	Complication due to chronic ulcerative proctitis
+8462481000006112	Fistula of intestine due to chronic ulcerative proctitis
+8462511000006116	Intestinal obstruction due to chronic ulcerative proctitis
+8462541000006117	Rectal hemorrhage due to chronic ulcerative proctitis
+8462531000006110	Rectal haemorrhage due to chronic ulcerative proctitis
+8462561000006118	Abscess of intestine co-occurrent and due to chronic ulcerative rectosigmoiditis
+8462581000006111	Complication due to chronic ulcerative rectosigmoiditis
+8462601000006118	Fistula of large intestine due to chronic ulcerative rectosigmoiditis
+8462611000006115	Intestinal obstruction due to chronic ulcerative rectosigmoiditis
+8462631000006114	Rectal haemorrhage due to chronic ulcerative rectosigmoiditis
+8462641000006116	Rectal hemorrhage due to chronic ulcerative rectosigmoiditis
+8467541000006115	Abscess of intestine co-occurrent and due to ulcerative colitis
+8467551000006118	Complication due to ulcerative colitis
+8467561000006116	Fistula of intestine due to ulcerative colitis
+8467571000006111	Intestinal obstruction due to ulcerative colitis
+8467581000006114	Rectal haemorrhage due to ulcerative colitis
+8467591000006112	Rectal hemorrhage due to ulcerative colitis
+4411741000006119	Acute ulcerative colitis
+2713501000006112	Chronic ulcerative ileocolitis
+2726621000006117	Severe chronic ulcerative colitis
+2726631000006119	Fulminant ulcerative colitis
+2743411000006118	Chronic ulcerative enterocolitis
+302953018	Ulcerative ileocolitis
+85901000006116	Ulcerative (chronic) ileocolitis
+309743013	Arthropathy in ulcerative colitis
+309836013	Juvenile arthritis in ulcerative colitis
+85891000006115	Ulcerative enterocolitis
+2896501000006115	Eosinophilic ulcerative colitis
+411543016	H/O: ulcerative colitis
+5574431000006111	History of ulcerative colitis
+85931000006112	Ulcerative colitis and/or proctitis
+435370011	Ulcerative proctocolitis
+302956014	Ulcerative proctocolitis NOS
+6705201000006110	Toxic megacolon due to ulcerative colitis
+6797981000006115	Iritis with ulcerative colitis
+2532953017	Exacerbation of ulcerative colitis
+72962011	Enterocolitis
+696071000006114	Mucous colitis and/or proctitis
+3204511000006110	Enterocolitis, inflammation involving both small intestine and colon
+3204521000006119	Inflammation of small intestine and colon
+7257811000006118	Chronic left-sided ulcerative colitis
+7260561000006112	Chronic ulcerative pancolitis
+7294371000006118	Chronic ulcerative colitis
+2872721013	Ulcerative pancolitis
+1816421000006112	Left sided ulcerative colitis
+3346671000006113	Chronic ulcerative proctitis
+496249010	Ulcerative proctitis
+3346721000006116	IP - Idiopathic proctitis
+3346691000006114	Ulcerative colitis confined to rectum
+3346681000006111	UC - Ulcerative colitis confined to rectum
+3346711000006112	Idiopathic proctitis
+496332018	Ulcerative rectosigmoiditis
+3351341000006118	Ulcerative colitis confined to rectum and sigmoid colon
+3351321000006113	Chronic ulcerative proctosigmoiditis
+3351311000006117	Chronic ulcerative rectosigmoiditis
+3351351000006116	Ulcerative proctosigmoiditis
+3553391000006113	UC - Ulcerative colitis
+302962016	Idiopathic proctocolitis NOS
+107644019	Ulcerative colitis
+2579429013	Idiopathic proctocolitis
+3553381000006110	Colitis gravis
+303762015	[X]Other ulcerative colitis
+7502561000006118	Ulcerative colitis in remission
+7952031000006116	Secondary autoimmune hemolytic anemia co-occurrent and due to ulcerative colitis
+7952041000006114	Hemolytic anemia associated with ulcerative colitis
+7952021000006119	Secondary autoimmune haemolytic anaemia co-occurrent and due to ulcerative colitis
+7952051000006111	Haemolytic anaemia associated with ulcerative colitis
+3774141000006118	Mild chronic ulcerative colitis
+3774151000006116	Chronic mild ulcerative colitis
+3780301000006118	Moderate chronic ulcerative colitis
+3780311000006115	Chronic moderate ulcerative colitis
+4784111000006112	Oral Crohn's disease
+4784091000006115	Crohn's disease of oral soft tissues
+302322010	Orofacial Crohn's disease
+302937016	Regional enteritis of the jejunum
+4785581000006112	Crohn disease of terminal ileum
+601091000006115	Crohn's disease of terminal ileum
+309744019	Arthropathy in Crohn's disease
+4808981000006112	Arthropathy in Crohn disease
+309833017	Juvenile arthritis in Crohn's disease
+4809351000006111	Juvenile arthritis in Crohn disease
+5073581000006111	Crohn's disease of gingivae
+5082831000006111	Crohn's disease of esophagus
+5082841000006118	Crohn disease of esophagus
+5082851000006116	Crohn disease of oesophagus
+5082821000006113	Crohn's oesophagitis
+5082801000006115	Crohn's disease of oesophagus
+5082811000006117	Crohn's esophagitis
+5083991000006112	Crohn disease of stomach
+5083971000006111	Crohn's disease of stomach
+5083981000006114	Crohn's gastritis
+5085631000006115	Perianal Crohn disease
+5085621000006118	Perianal Crohn's disease
+5548941000006118	Crohn disease activity index
+5548931000006111	CDAI - Crohn's disease activity index
+5548921000006113	Crohn's disease activity index
+886291000006112	Regional enteritis - Crohn
+1222351011	Crohn's disease NOS
+3047381000006117	Granulomatous enteritis
+56770011	Granulomatous enteritis
+56765016	Crohn's disease
+302947018	Regional enteritis NOS
+3047391000006119	CD - Crohn's disease
+3047371000006115	Regional enteritis
+3047411000006119	Crohn disease
+3047431000006113	RE - regional enteritis
+303761010	[X]Other Crohn's disease
+179501000006113	Crohn's regional enteritis
+3047421000006110	Crohns disease
+3113551000006113	Crohn disease of ileum
+302940016	Crohn's disease of ileum
+3113541000006111	Crohn's ileitis
+302939018	Crohn's disease of the ileum unspecified
+2559801000006116	Crohn's proctitis
+2559781000006115	Crohn's disease of rectum
+488238014	Regional enteritis of the rectum
+2559791000006117	Regional enteritis of rectum
+2559821000006114	Crohn disease of rectum
+6582841000006118	Gastrointestinal Crohn's disease
+6582851000006116	Gastrointestinal Crohn disease
+6582871000006114	Crohn disease of intestine
+6582861000006119	Crohn's disease of intestine
+6632031000006117	Crohn disease of skin
+6632021000006115	Crohn's disease of skin
+6664411000006115	Crohn disease of vulva
+6664401000006118	Vulval Crohn's disease
+6664391000006115	Crohn's disease of vulva
+6664431000006114	Penile Crohn's disease
+6664441000006116	Crohn disease of penis
+6664421000006111	Crohn's disease of penis
+6664451000006119	Crohn's disease of scrotum
+6664461000006117	Scrotal Crohn's disease
+6664471000006112	Crohn disease of scrotum
+6664481000006110	Metastatic Crohn's disease of skin
+6664491000006113	Metastatic Crohn disease of skin
+6797991000006117	Iritis with Crohn's disease
+6798001000006110	Iritis with Crohn disease
+6839131000006116	Crohn stricture of colon
+6839121000006119	Crohn's stricture of colon
+6853111000006114	Exacerbation of Crohn disease of large intestine
+2532950019	Exacerbation of Crohn's disease of large intestine
+2532958014	Exacerbation of Crohn's disease of small intestine
+6853131000006115	Exacerbation of Crohn disease of small intestine
+7060771000006117	Crohn disease in remission
+7060761000006112	Crohn's disease in remission
+3316801000006112	Crohn disease of colon
+601031000006119	CC - Crohn's colitis
+3316791000006111	GC - Granulomatous colitis
+3316761000006115	Regional colitis
+3316811000006110	Crohns disease, colon
+3316751000006117	Crohn's disease of colon
+3316771000006110	Granulomatous colitis
+179521000006115	Regional enteritis of the colon
+497569010	Regional enteritis of the duodenum
+3414701000006116	Crohn's duodenitis
+3414681000006119	Crohn's disease of duodenum
+3414711000006118	Crohn disease of duodenum
+3420851000006113	Regional enteritis of small intestine
+3420881000006117	Crohn disease of small intestine
+3420861000006110	Regional ileitis of small intestine
+3420871000006115	Segmental ileitis of small intestine
+3420891000006119	Crohns disease, small intestine
+179571000006119	Regional enteritis of the small bowel
+302941017	Crohn's disease of small intestine
+3497981000006115	Crohn's disease of pylorus
+3497991000006117	Crohn disease of pylorus
+3648641000006111	Crohn's disease of pyloric antrum
+3648651000006113	Crohn disease of pyloric antrum
+3668461000006119	Crohn's disease of small intestine and colon
+3668441000006118	Crohn's disease of small AND large intestines
+3668451000006116	Crohn disease of small AND large intestines
+7821461000006119	Crohn disease of anal canal
+7837051000006115	Crohn's disease of gastrointestinal anastomosis
+7877161000006117	Extraintestinal Crohn's
+7877171000006112	Extra-intestinal Crohn's
+7954661000006112	Crohn disease of appendix
+7959171000006110	Perianal fistula due to Crohn's disease
+3527134013	Crohn disease of upper gastrointestinal tract
+2621151000006116	Crohn disease of large bowel
+2621161000006119	Crohns disease, large intestine
+396357012	Crohn's disease of large bowel
+1495442018	Regional enteritis of the large bowel
+3984681000006119	Crohn's jejunitis
+3984691000006116	Crohn disease of jejunum
+3984671000006117	Crohn's disease of jejunum

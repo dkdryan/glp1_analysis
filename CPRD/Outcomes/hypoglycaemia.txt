@@ -1,0 +1,75 @@
+medcodeid	term
+11927561000006100	Hypoglycemic coma co-occurrent and due to diabetes mellitus type II
+12726891000006100	Hypoglycaemia unspecified
+1773555016	Hypoglycaemic attack requiring 3rd party assistance
+1807191000006110	Recurrent severe hypoglycaemia
+1957911000006110	H/O: hypoglycaemic event in diabetes
+2503581000006110	Reactive hypoglycemia
+2503591000006110	Hypoglycemic reaction
+2503601000006110	Hypoglycaemic reaction
+2636331000000110	Hypoglycaemic attack - attendance by ambulance crew
+280511000006113	Non-insulin dependent diabetes mellitus with hypoglyca coma
+2831211000006110	Ketotic hypoglycaemia
+2831221000006110	Ketotic hypoglycemia
+292636013	Hypoglycaemic coma NOS
+292640016	Hypoglycaemia
+292641017	Reactive hypoglycaemia
+292645014	Hypoglycaemia unspecified NOS
+292669013	Drug-induced hypoglycaemia without coma
+293761012	[X]Other hypoglycaemia
+3574821000006110	Mixed hypoglycaemia
+3574831000006110	Mixed hypoglycemia
+38211000033114	Drugs Used In The Treatment Of Hypoglycaemia
+398792011	Hypoglycaemic coma
+459167016	Type 2 diabetes mellitus with hypoglycaemic coma
+459169018	Hypoglycaemic coma co-occurrent and due to diabetes mellitus type II
+4636441000006110	Last hypoglycaemia attack
+4636461000006110	Last hypoglycemia attack
+4758461000006110	Drug-induced hypoglycemia without coma
+5110041000006110	Hypoglycaemic disorder
+5110051000006110	Hypoglycemic disorder
+5110071000006110	Hypoglycaemic event in diabetes
+5110081000006110	Hypoglycemic event in diabetes
+5110091000006110	Hypoglycaemic state in diabetes
+5110101000006110	Hypoglycemic state in diabetes
+5110111000006110	Nocturnal hypoglycaemia
+5110121000006110	Nocturnal hypoglycemia
+5110141000006110	Recurrent severe hypoglycemia
+5110211000006110	Drug-induced hypoglycaemia
+5110221000006110	Drug-induced hypoglycemia
+5289101000006110	Hypoglycaemic response
+5289111000006110	Hypoglycemic response
+5500141000006110	Hypoglycemic coma
+5523471000006110	Hypoglycaemic syndrome
+5523481000006110	Hypoglycemic syndrome
+5912361000006110	Hypoglycemia
+5980721000006110	Hypoglycaemia-induced convulsion
+5980731000006110	Hypoglycemia-induced fit
+5980741000006110	Hypoglycemia-induced seizure
+5980751000006110	Hypoglycaemia-induced fit
+5980761000006110	Hypoglycaemia-induced seizure
+5980771000006110	Hypoglycemia-induced convulsion
+6214381000006110	Hypoglycaemic shock
+6214391000006110	Hypoglycemic shock
+6346401000006110	Patient death or serious disability associated with hypoglycaemia, the onset of which occurs whilst the patient is being cared for in a healthcare facility
+6346411000006110	Patient death or serious disability associated with hypoglycemia, the onset of which occurs while the patient is being cared for in a healthcare facility
+637101000000118	Other hypoglycaemia
+6648301000006110	Hypoglycemic attack requiring 3rd party assistance
+6648311000006110	Hypoglycemic attack requiring third party assistance
+6976921000006110	Hypoglycaemic coma in diabetes mellitus
+6976931000006110	Hypoglycemic coma in diabetes mellitus
+771361000006113	Insulin dependent diabetes mellitus with hypoglycaemic coma
+7738361000006110	Exercise-induced hyperinsulinemic hypoglycemia
+7738371000006110	Exercise-induced hyperinsulinaemic hypoglycaemia
+7755931000006110	Adult onset non-insulinoma persistent hyperinsulinaemic hypoglycaemia
+7755941000006110	Adult onset non-insulinoma persistent hyperinsulinemic hypoglycemia
+7783451000006110	Hypoglycaemic coma co-occurrent and due to diabetes mellitus type II
+789101000006116	Hypoglycaemia requiring GP/Paramedic since last appointment
+8025151000006110	Insulin reactive hypoglycaemia in type 2 diabetes mellitus
+8025161000006110	Insulin reactive hypoglycemia in type 2 diabetes mellitus
+8037841000006110	Hypoglycaemia due to type 2 diabetes mellitus
+8037851000006110	Hypoglycemia due to type 2 diabetes mellitus
+84521000006116	Type 2 diabetes mellitus with hypoglycaemic coma
+84891000006116	Type II diabetes mellitus with hypoglycaemic coma
+881531000006119	Hypoglycaemia
+960571000006115	Hypoglycaemia

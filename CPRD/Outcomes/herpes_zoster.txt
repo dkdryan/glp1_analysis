@@ -1,0 +1,80 @@
+medcodeid	term	herpes_zoster_cat
+1139221000000111	hutchinson's sign - herpes zoster involving nose tip	zoster
+1219080012	herpes zoster meningitis	zoster
+1229869010	herpes zoster with keratoconjunctivitis	zoster
+13714841000006118	herpes zoster conjunctivitis of right eye	zoster
+145090014	herpes zoster ophthalmicus	zoster
+16921016	herpetic meningoencephalitis	zoster
+18244018	herpes zoster with meningitis	zoster
+18585010	herpes zoster iridocyclitis	zoster
+191651000006117	ramsay hunt syndrome	zoster
+2574471000006111	zoster	zoster
+2666881000006119	varicella-zoster meningitis	zoster
+2810121000006119	varicella-zoster virus	zoster
+2810141000006114	vzv - varicella-zoster virus	zoster
+2810161000006113	hz - herpes zoster virus	zoster
+2810171000006118	herpes zoster	zoster
+2849161000006111	herpes zoster auricularis	zoster
+2849191000006115	herpes zoster oticus	zoster
+2849211000006119	hzo - herpes zoster oticus	zoster
+2849241000006115	ramsay hunt syndrome - auricular	zoster
+2849261000006116	ramsay hunt syndrome 2	zoster
+286714015	herpes zoster with ophthalmic complication	zoster
+286715019	herpes zoster with dermatitis of eyelid	zoster
+286717010	herpes zoster with other ophthalmic complication	zoster
+286718017	herpes zoster with complication	zoster
+286721015	herpes zoster with other specified complication nos	zoster
+286722010	herpes zoster with unspecified complications	zoster
+286723017	herpes zoster	zoster
+288153012	[x]zoster with other complications	zoster
+288154018	[x]zoster without complications	zoster
+3160601000006119	ramsay hunt syndrome 1	zoster
+3184411000006110	herpes zoster keratoconjunctivitis	zoster
+344957015	zoster encephalitis	zoster
+344958013	herpes zoster encephalitis	zoster
+36819018	geniculate herpes zoster	zoster
+3922471000006119	zoster ophthalmicus	zoster
+395349015	herpes zoster with nervous system complication	zoster
+44081000006115	ophthalmic herpes zoster infection	zoster
+4742251000006116	herpes zoster dermatitis of eyelids	zoster
+4769061000006113	ramsay hunt syndrome - ataxia	zoster
+481174015	herpes zoster otitis externa	zoster
+5009201000006111	acute trigeminal herpes zoster	zoster
+5074551000006118	herpes zoster infection of oral mucosa	zoster
+5148171000006119	thoracic herpes zoster infection	zoster
+5148181000006116	lumbar herpes zoster infection	zoster
+5148191000006118	maxillary herpes zoster infection	zoster
+5148201000006115	mandibular herpes zoster infection	zoster
+5148211000006117	multidermatomal herpes zoster infection	zoster
+5989241000006119	varicella-zoster virus infection	zoster
+625341000006116	disseminated herpes zoster	zoster
+640911000006110	encephalitis due to herpes zoster	zoster
+6589131000006113	herpes zoster keratitis	zoster
+6896151000006110	varicella-zoster virus eyelid dermatitis	zoster
+7024711000006112	corneal haze due to herpes zoster	zoster
+7033231000006113	herpes zoster corneal endotheliitis	zoster
+7033251000006118	herpes zoster corneal endothelialitis	zoster
+706441000006117	herpes zoster with meningitis	zoster
+778951000006117	infective otitis externa due to herpes zoster	zoster
+801821000033116	*herpes zoster	zoster
+822201000006110	herpes zoster - otitis externa	zoster
+822321000006112	herpes zoster with other cns complication nos	zoster
+822331000006110	herpes zoster with other cns complications	zoster
+879141000006110	ophthalmic herpes zoster	zoster
+879151000006112	other herpes zoster	zoster
+8902018	herpes zoster infection	zoster
+8904017	shingles	zoster
+905671000006114	[rfc] shingles	zoster
+905931000006117	[rfc] shingles	zoster
+9871621000006119	keratitis of right eye due to herpes zoster	zoster
+988701000006119	ophthalmic herpes zoster	zoster
+211231000006113	post-herpetic polyneuropathy	PHN
+211241000006115	postherpetic trigeminal neuralgia	PHN
+212551000006110	post-zoster neuralgia	PHN
+217001000006117	post-herpetic neuralgia	PHN
+2533651000006115	phn - post-herpetic neuralgia	PHN
+297557016	polyneuropathy in herpes zoster	PHN
+30355011	post-herpetic trigeminal neuralgia	PHN
+3743821000006116	nerve pain from shingles	PHN
+4765019	postherpetic neuralgia	PHN
+5009871000006116	intercostal post-herpetic neuralgia	PHN

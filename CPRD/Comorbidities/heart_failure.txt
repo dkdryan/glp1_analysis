@@ -1,0 +1,90 @@
+medcodeid	term
+1165041000000115	heart failure resolved
+139475013	heart failure
+139482012	cardiac failure
+141306010	left ventricular failure
+147247018	chronic congestive heart failure
+1484917012	heart failure follow-up
+1484918019	heart failure annual review
+1488804017	heart failure confirmed
+1489358014	left ventricular diastolic dysfunction
+1495417010	asthma - cardiac
+1539381000006117	heart failure lifestyle plan commenced
+1539391000006119	heart failure information starter pack provided
+1539471000006111	heart failure monitoring - unstable symptoms
+1539481000006114	heart failure monitoring - specialist clinical needs
+1539491000006112	heart failure monitoring - social issues
+1539501000006116	heart failure monitoring - psychological issues
+1539511000006118	heart failure monitoring - multiple readmissions
+1539521000006114	heart failure monitoring - co-medications
+1539531000006112	heart failure monitoring - co-morbidities
+1539541000006119	heart failure monitoring - palliative care
+1576321000006113	cause of death- congestive cardiac failure
+1647701000000118	heart failure with normal ejection fraction
+1661371000000112	hfnef - heart failure with normal ejection fraction
+1693911000000115	referral to heart failure education group declined
+1705341000000110	discharge from heart failure nurse service
+1728531000006116	heart failure resolved
+1746171000000119	has heart failure management plan
+1747691000006119	emergency heart failure admission since last appointment
+1784061000006118	preferred place of care for next exacerbation heart failure
+1824091000006119	heart failure clinical pathway protocol followed
+18472010	acute congestive heart failure
+1856361000006116	heart failure monitoring in primary care
+1856371000006111	heart failure monitoring in secondary care
+1861731000006114	auras-af - consider the patient to have heart failure
+1991651000006115	severe left ventricular systolic dysfunction
+2115781000000114	heart failure self-management plan review
+2117931000000116	heart failure self-management plan agreed
+2122191000000110	education about deteriorating heart failure
+2159197017	echocardiogram shows left ventricular systolic dysfunction
+2159198010	echocardiogram shows left ventricular diastolic dysfunction
+216184014	congestive heart failure monitoring
+216207010	left ventricular systolic dysfunction
+2205951000000117	heart failure clinical pathway
+2227501000000110	heart failure with preserved ejection fraction
+223981000000118	cardiac failure nos
+2352391000000117	on optimal heart failure therapy
+251680018	h/o: heart failure
+2548316014	seen by community heart failure nurse
+2549208013	admit heart failure emergency
+2549243014	seen in heart failure clinic
+2616470012	new york heart association classification - class i
+2616471011	new york heart association classification - class ii
+2616472016	new york heart association classification - class iii
+2616473014	new york heart association classification - class iv
+2645623019	heart failure education
+2675255018	congestive heart failure due to valvular disease
+2694523019	left ventricular cardiac dysfunction
+300179017	decompensated cardiac failure
+300180019	compensated cardiac failure
+300190010	acute left ventricular failure
+300217019	post cardiac operation heart failure nos
+305601017	cardiac failure following abortive pregnancy
+308011000000119	heart failure information given to patient
+308041000000118	referral to heart failure exercise programme
+308261000000111	heart failure review completed
+308301000000118	heart failure care plan discussed with patient
+311561000000117	referred to heart failure education group
+316833010	congenital cardiac failure
+317955011	[d]cardiorespiratory failure
+325061011	cardiorespiratory failure as a complication of care
+350484012	heart failure as a complication of care
+395772015	heart failure nos
+404741000000119	heart failure 6 month review
+411506018	impaired left ventricular function
+451426015	cardiac failure therapy
+453099015	h/o: heart failure in last year
+493287011	congestive cardiac failure
+504901000006118	benign hypertensive heart disease with ccf
+510016018	biventricular failure
+70653017	congestive heart failure
+728671000006119	malignant hypertensive heart disease with ccf
+72934016	rheumatic left ventricular failure
+741681000006111	hypertensive heart disease nos with ccf
+741701000006114	hypertensive heart&renal dis wth (congestive) heart failure
+784191000006110	impaired left ventricular function
+789941000006117	hyperten heart&renal dis+both(congestv)heart and renal fail
+833381000006119	new york heart assoc classification heart failure symptoms
+905391000006119	[rfc] cardiac failure
+94251011	acute heart failure

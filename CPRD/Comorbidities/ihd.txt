@@ -1,0 +1,608 @@
+medcodeid	term	Source
+4031011	Old myocardial infarction	Both
+4032016	Healed myocardial infarction	Both
+7844010	preinfarction syndrome	Bidulka
+7845011	unstable angina	Bidulka
+7847015	crescendo angina	Bidulka
+32122016	status anginosus	Bidulka
+36036010	syncope anginosa	Bidulka
+37443015	Heart attack	Both
+59952018	nocturnal angina	Bidulka
+89332015	Atherosclerotic heart disease	Both
+94884017	Acute myocardial infarction	Both
+98087016	angina decubitus	Bidulka
+109915012	Post-myocardial infarction syndrome	Both
+109916013	Dressler's syndrome	Both
+116992017	Acute subendocardial infarction	Both
+208365015	Postoperative myocardial infarction	Both
+251679016	h/o: angina pectoris	Bidulka
+256451015	ECG: myocardial ischaemia NOS	Exeter
+256452010	ECG: myocardial infarction	Both
+256454011	ECG: old myocardial infarction	Both
+256455012	ECG: antero-septal infarct.	Both
+256457016	ECG:posterior/inferior infarct	Both
+256458014	ECG: subendocardial infarct	Both
+256459018	ECG: lateral infarction	Both
+256460011	ECG: myocardial infarct NOS	Both
+256508017	ecg: q wave abnormal	Bidulka
+264492012	angina control	Bidulka
+264493019	angina control - good	Bidulka
+264494013	angina control - poor	Bidulka
+264495014	angina control - improving	Bidulka
+264496010	angina control - worsening	Bidulka
+264497018	angina control nos	Bidulka
+264500012	chd monitoring	Bidulka
+271073015	saphenous vein graft replacement of one coronary artery	Bidulka
+271074014	saphenous vein graft replacement of two coronary arteries	Bidulka
+271075010	saphenous vein graft replacement of three coronary arteries	Bidulka
+271079016	saphenous vein graft replacement coronary artery nos	Bidulka
+271080018	other autograft replacement of coronary artery	Bidulka
+271081019	autograft replacement of one coronary artery nec	Bidulka
+271082014	autograft replacement of two coronary arteries nec	Bidulka
+271083016	autograft replacement of three coronary arteries nec	Bidulka
+271084010	autograft replacement of four of more coronary arteries nec	Bidulka
+271086012	other autograft replacement of coronary artery nos	Bidulka
+271087015	allograft bypass of coronary artery	Bidulka
+271088013	allograft replacement of coronary artery	Bidulka
+271089017	allograft replacement of one coronary artery	Bidulka
+271092018	allograft replacement of two coronary arteries	Bidulka
+271093011	allograft replacement of three coronary arteries	Bidulka
+271094017	allograft replacement of four or more coronary arteries	Bidulka
+271095016	other specified allograft replacement of coronary artery	Bidulka
+271096015	allograft replacement of coronary artery nos	Bidulka
+271097012	prosthetic bypass of coronary artery	Bidulka
+271098019	prosthetic replacement of coronary artery	Bidulka
+271099010	prosthetic replacement of one coronary artery	Bidulka
+271100019	prosthetic replacement of two coronary arteries	Bidulka
+271101015	prosthetic replacement of three coronary arteries	Bidulka
+271102010	prosthetic replacement of four or more coronary arteries	Bidulka
+271103017	other specified prosthetic replacement of coronary artery	Bidulka
+271104011	prosthetic replacement of coronary artery nos	Bidulka
+271105012	revision of bypass for coronary artery	Bidulka
+271106013	revision of bypass for one coronary artery	Bidulka
+271107016	revision of bypass for two coronary arteries	Bidulka
+271108014	revision of bypass for three coronary arteries	Bidulka
+271109018	revision of bypass for four or more coronary arteries	Bidulka
+271110011	revision of connection of thoracic artery to coronary artery	Bidulka
+271112015	other specified revision of bypass for coronary artery	Bidulka
+271113013	revision of bypass for coronary artery nos	Bidulka
+271114019	connection of mammary artery to coronary artery	Bidulka
+271115018	creation of bypass from mammary artery to coronary artery	Bidulka
+271126012	single implantation of mammary artery into coronary artery	Bidulka
+271128013	connection of mammary artery to coronary artery nos	Bidulka
+271129017	connection of other thoracic artery to coronary artery	Bidulka
+271132019	single anastomosis of thoracic artery to coronary artery nec	Bidulka
+271135017	connection of other thoracic artery to coronary artery nos	Bidulka
+271148018	transluminal balloon angioplasty of coronary artery nos	Bidulka
+271162013	endarterectomy of coronary artery nec	Bidulka
+271165010	other replacement of coronary artery	Bidulka
+271166011	replacement of coronary arteries using multiple methods	Bidulka
+271167019	other specified replacement of coronary artery	Bidulka
+271168012	replacement of coronary artery nos	Bidulka
+271169016	other bypass of coronary artery	Bidulka
+271170015	other specified other bypass of coronary artery	Bidulka
+271171016	other bypass of coronary artery nos	Bidulka
+272107018	percutaneous transluminal angioplasty of artery nec	Bidulka
+272117011	rotary blade angioplasty	Bidulka
+272295013	peroperative angioplasty	Bidulka
+299707016	Acute anterior myocardial infarction	Both
+299708014	Acute anteroapical infarction	Both
+299709018	Anterior myocardial infarction NOS	Both
+299710011	Acute posterior myocardial infarction	Both
+299711010	Acute lateral myocardial infarction	Both
+299712015	True posterior myocardial infarction	Both
+299714019	Acute myocardial infarction of inferior wall	Both
+299718016	Other acute myocardial infarction	Both
+299719012	Acute atrial infarction	Both
+299720018	Other acute myocardial infarction NOS	Both
+299721019	Acute myocardial infarction NOS	Both
+299723016	Other acute and subacute ischaemic heart disease	Both
+299741012	preinfarction syndrome nos	Bidulka
+299742017	Coronary thrombosis not resulting in myocardial infarction	Both
+299745015	Acute coronary insufficiency	Both
+299750014	Other acute and subacute ischaemic heart disease NOS	Both
+299757012	Angina pectoris	Both
+299758019	Stenocardia	Both
+299763015	angina decubitus nos	Bidulka
+299765010	Angina pectoris NOS	Both
+299776014	Chronic ischaemic heart disease	Both
+299782012	Single coronary vessel disease	Exeter
+299783019	Double coronary vessel disease	Exeter
+299796018	Ischaemic cardiomyopathy	Both
+299800012	Other specified chronic ischaemic heart disease	Both
+299804015	Other specified chronic ischaemic heart disease NOS	Both
+299805019	Other chronic ischaemic heart disease NOS	Both
+299808017	Subsequent myocardial infarction	Both
+299811016	Subsequent myocardial infarction of anterior wall	Both
+299812011	Subsequent myocardial infarction of inferior wall	Both
+299813018	Subsequent myocardial infarction of other sites	Both
+299834013	Other specified ischaemic heart disease	Both
+299835014	Ischaemic heart disease NOS	Both
+300874013	[X]Other forms of angina pectoris	Both
+300876010	[X]Other forms of acute ischaemic heart disease	Both
+300879015	[X]Other forms of chronic ischaemic heart disease	Both
+300881018	[X]Subsequent myocardial infarction of other sites	Both
+300882013	[X]Subsequent myocardial infarction of unspecified site	Both
+324808010	mechanical complication of coronary bypass	Bidulka
+338974012	ischaemic chest pain	Bidulka
+348644016	coronary artery bypass graft operations	Bidulka
+350346019	Triple vessel disease of the heart	Exeter
+350348018	stable angina	Bidulka
+350350014	new onset angina	Bidulka
+350354017	Silent myocardial ischaemia	Both
+350376014	Silent myocardial infarction	Both
+350379019	Cardiac syndrome X	Exeter
+394286010	double anastomosis of mammary arteries to coronary arteries	Bidulka
+405092018	single anastomosis of mammary artery to coronary artery nec	Bidulka
+411159010	lima single anastomosis	Bidulka
+411160017	rima single anastomosis	Bidulka
+411904010	Aspirin prophylaxis for ischaemic heart disease	Exeter
+442204010	angina on effort	Bidulka
+447324018	Acute Q-wave infarct	Both
+450322013	Acute non-Q wave infarction	Both
+451132018	[v]presence of coronary artery bypass graft	Bidulka
+451369010	H/O: Myocardial infarction in last year	Both
+451370011	h/o: angina in last year	Bidulka
+451372015	H/O: Treatment for ischaemic heart disease	Both
+451425016	antianginal therapy	Bidulka
+453269016	[v]status following coronary angioplasty nos	Bidulka
+455422014	Postoperative subendocardial myocardial infarction	Both
+455423016	Postoperative myocardial infarction, unspecified	Both
+456362017	prosthetic graft patch angioplasty	Bidulka
+456363010	percutaneous transluminal angioplasty of vascular graft	Bidulka
+458410010	Post infarct angina	Both
+459487012	refractory angina	Bidulka
+459488019	Transient myocardial ischaemia	Both
+459859010	Asymptomatic coronary heart disease	Both
+460133017	coronary heart disease annual review	Bidulka
+460686018	[v]presence of aortocoronary bypass graft	Bidulka
+460687010	[v]presence of coronary angioplasty implant and graft	Bidulka
+484402013	percutaneous transluminal laser coronary angioplasty	Bidulka
+494260016	impending infarction	Bidulka
+494261017	worsening angina	Bidulka
+494438016	Subendocardial ischaemia	Both
+498328016	angina at rest	Bidulka
+1218860015	Acute papillary muscle infarction	Both
+1221061012	open angioplasty of coronary artery	Bidulka
+1221554018	other autograft bypass of coronary artery	Bidulka
+1227364015	[v]presence of coronary artery bypass graft - cabg	Bidulka
+1228282017	saphenous vein graft replacement of coronary artery	Bidulka
+1229885017	Microinfarction of heart	Exeter
+1234005010	Acute inferoposterior infarction	Both
+1234306015	Acute septal infarction	Both
+1484833014	coronary heart disease review	Bidulka
+1488382011	acute coronary syndrome	Bidulka
+1488440011	coronary heart disease medication review	Bidulka
+1780442013	attends coronary heart disease monitoring	Bidulka
+1780491019	Acute ST segment elevation myocardial infarction	Both
+1780501013	Acute non-ST segment elevation myocardial infarction	Both
+1785743019	rotary blade coronary angioplasty	Bidulka
+1786197015	Coronary thrombosis	Both
+1786198013	Thrombosis - coronary	Both
+2160096015	coronary artery bypass graft occlusion	Bidulka
+2534664018	Ischaemic heart disease	Both
+2534674015	Chronic myocardial ischaemia	Both
+2535176014	percutaneous coronary intervention	Bidulka
+2535177017	emergency percutaneous coronary intervention	Bidulka
+2536354015	insertion of coronary artery stent	Bidulka
+2536393012	Arteriosclerotic heart disease	Both
+2536395017	Coronary artery disease	Both
+2537480011	IHD - Ischaemic heart disease	Both
+2537483013	Chronic coronary insufficiency	Both
+2619484018	MI - Myocardial infarction aborted	Both
+2675882017	percutaneous transluminal balloon angioplasty of artery	Bidulka
+3526080018	Mural thrombus of right ventricle following acute myocardial infarction	Exeter
+3527838013	Myocardial infarction clinical management plan	Exeter
+36861000006113	other autograft replacement of coronary artery os	Bidulka
+39111000006114	Other acute and subacute ischaemic heart disease	Both
+67081000006119	Ventricular septal defect as current complication following acute myocardial infarction	Both
+72571000006115	unstable angina	Bidulka
+89711000006118	transluminal balloon angioplasty of coronary artery	Bidulka
+89731000006112	transluminal balloon angioplasty of coronary artery os	Bidulka
+100681000006116	Thrombosis of atrium, auricular appendage, and ventricle as current complications following acute myocardial infarction	Both
+118831000006118	Subsequent myocardial infarction of unspecified site	Both
+142431000006114	single implantation thoracic artery into coronary artery nec	Bidulka
+158601000006116	Rupture of cardiac wall without haemopericardium as current complication following acute myocardial infarction	Both
+158611000006118	Rupture of chordae tendinae as current complication following acute myocardial infarction	Both
+159001000006119	Rupture of papillary muscle as current complication following acute myocardial infarction	Both
+161451000006116	saphenous vein graft bypass of coronary artery	Bidulka
+161481000006112	saphenous vein graft replacement of coronary artery os	Bidulka
+161491000006110	saphenous vein graft replacement of four+ coronary arteries	Bidulka
+212061000006119	Postoperative transmural myocardial infarction of anterior wall	Both
+212071000006114	Postoperative transmural myocardial infarction of inferior wall	Both
+212081000006112	Postoperative transmural myocardial infarction other sites	Both
+212091000006110	Postoperative transmural myocardial infarction unspec site	Both
+216351000006118	Post infarction pericarditis	Both
+219521000000119	Attack - heart	Both
+219531000000117	MI - acute myocardial infarction	Both
+230021000006115	Personal history of myocardial infarction	Both
+238561000006119	percut translum balloon angioplasty bypass graft coronary a	Bidulka
+238571000006114	percut translum balloon angioplasty mult coronary arteries	Bidulka
+238581000006112	percut translum coronary thrombolytic therapy- streptokinase	Bidulka
+238641000006117	percut transluminal balloon angioplasty one coronary artery	Bidulka
+238651000006115	percut transluminal coronary thrombolysis with streptokinase	Bidulka
+238821000006111	percutaneous balloon coronary angioplasty	Bidulka
+311461000000116	insertion of drug-eluting coronary artery stent	Bidulka
+354901000000117	percutaneous transluminal atherectomy of coronary artery	Bidulka
+362461000006119	[X]Acute transmural myocardial infarction of unspecif site	Both
+394541000006112	[X]Ischaemic heart diseases	Both
+408571000006116	[X]Other current complicatns following acute myocard infarct	Both
+455641000006112	Acute anterolateral myocardial infarction	Both
+455651000006114	Acute anteroseptal myocardial infarction	Both
+457531000006110	Acute inferolateral myocardial infarction	Both
+460681000006116	Acute transmural myocardial infarction of unspecif site	Both
+482811000006113	angina at rest	Bidulka
+482911000006118	angina grading (canadian cardiovascular society)	Bidulka
+482941000006119	Angina pectoris NOS	Both
+498031000006112	Atrial septal defect as current complication following acute myocardial infarction	Both
+537751000006115	Cardiac rupture after acute myocardial infarction	Both
+543291000006110	Myocardial infarction with complication	Both
+585631000000113	Emergency hospital admission for ischaemic heart disease	Both
+589721000006114	connection of mammary artery to coronary artery os	Bidulka
+589781000006113	connection of other thoracic artery to coronary artery os	Bidulka
+595731000006114	Coronary atherosclerosis	Both
+616081000006113	Diabetes mellitus insulin-glucose infusion in acute myocardial infarction	Both
+627951000006112	double anastom thoracic arteries to coronary arteries nec	Bidulka
+628021000006118	double implant of mammary arteries into coronary arteries	Bidulka
+628031000006115	double implant thoracic arteries into coronary arteries nec	Bidulka
+634751000006116	ECG myocardial ischaemia	Exeter
+635061000006116	ecg: q wave pathological	Bidulka
+635641000006111	ECG:shows myocardial ischaemia	Exeter
+682481000006118	Myocardial infarction aborted	Both
+810811000006116	H/O: myocardial infarct at less than 60	Both
+810821000006112	H/O: myocardial infarct at greater than 60	Both
+813961000006116	Haemopericardium as current complication following acute myocardial infarction	Both
+854491000006113	unstable angina	Bidulka
+855991000006115	angina control - stable	Bidulka
+856011000006116	angina control - unsatisfactory	Bidulka
+865181000006111	coronary artery venous graft	Bidulka
+865191000006114	insertn coronary artery stent	Bidulka
+865201000006112	coronary a revasc. by-pass	Bidulka
+865211000006110	heart: int. mammary a implant	Bidulka
+865221000006119	int.mammary coronary a by-pass	Bidulka
+865281000006115	angioplasty of coronary artery	Bidulka
+865291000006117	coronary angioplasty	Bidulka
+865301000006116	percut angiopl coronary artery	Bidulka
+884141000006116	Coronary thrombosis	Both
+884151000006119	Myocardial Infarction	Both
+884161000006117	Acute/subacute IHD NOS	Exeter
+884171000006112	Chr. ischaemic heart dis. NOS	Exeter
+900001000006119	bypass graft mech. complic.	Bidulka
+905351000006113	[rfc] myocardial infarction (mi)	Bidulka
+905381000006117	[rfc] angina	Bidulka
+908791000006113	[rfc] coronary heart disease	Bidulka
+931961000006117	Acute coronary syndrome	Both
+932081000006118	first myocardial infarction	Bidulka
+933021000006113	angioplasty of coronary artery	Bidulka
+960181000006111	anginal pain	Bidulka
+967931000006114	Acute myocardial infarction of posterolateral wall	Both
+987711000006115	int.mammary coronary a by-pass	Bidulka
+1539331000006118	h/o: coronary heart disease	Bidulka
+1547311000006116	percut translum cutting balloon angioplasty coronary artery	Bidulka
+1547631000006117	perc translumin balloon angioplasty stenting coronary artery	Bidulka
+1547641000006110	perc translum ball angio insert 1-2 drug elut stents cor art	Bidulka
+1547651000006112	perc tran ball angio ins 3 or more drug elut stents cor art	Bidulka
+1547661000006114	perc translum balloon angioplasty insert 1-2 stents cor art	Bidulka
+1547671000006119	percutaneous cor balloon angiop 3 more stents cor art nec	Bidulka
+1547681000006116	os perc translumina balloon angioplast stenting coronary art	Bidulka
+1547691000006118	perc translum balloon angioplasty stenting coronary art nos	Bidulka
+1548361000006119	percutaneous transluminal atherectomy	Bidulka
+1576271000006117	cause of death- myocardial infarction	Bidulka
+1576301000006115	cause of death- acute myocardial infarction	Bidulka
+1576311000006117	cause of death- angina pectoris	Bidulka
+1731551000000112	angina self management plan commenced	Bidulka
+1731571000000115	angina self management plan completed	Bidulka
+1738171000006114	History of myocardial infarction	Both
+1752201000000116	frequency of angina	Bidulka
+1771621000006111	coronary heart disease care plan	Bidulka
+1774801000000114	coronary heart disease care plan	Bidulka
+1823891000006113	coronary heart disease confirmed	Bidulka
+1856391000006112	coronary heart disease monitoring in primary care	Bidulka
+1856401000006114	coronary heart disease monitoring in secondary care	Bidulka
+1895641000006114	on coronary heart disease register	Bidulka
+2115181000000110	Coronary microvascular disease	Exeter
+2117311000000111	angina self-management plan review	Bidulka
+2117731000000119	angina self-management plan agreed	Bidulka
+2173281000000112	h/o acute coronary syndrome	Bidulka
+2210191000000118	referral to angina plan self-management programme	Bidulka
+2210251000000115	referral to angina plan self-management programme declined	Bidulka
+2503001000006118	Acute myocardial infarction of basal-lateral wall	Exeter
+2515471000006117	Septal infarction by electrocardiogram	Exeter
+2515481000006119	Septal infarction by EKG	Exeter
+2526351000006116	Healed coronary	Exeter
+2609111000000119	Non-obstructive coronary atherosclerosis	Both
+2616611000006112	Inferior myocardial infarction on electrocardiogram	Exeter
+2616621000006116	Inferior infarction by EKG	Exeter
+2616631000006118	Inferior myocardial infarction on ECG	Exeter
+2616641000006111	Inferior myocardial infarction on ECG (electrocardiogram)	Exeter
+2855301000006112	Myocardial infarction	Exeter
+2855311000006110	Infarction of heart	Exeter
+2855321000006119	Cardiac infarction	Exeter
+2855341000006114	MI - Myocardial infarction	Exeter
+2855351000006111	Myocardial infarct	Exeter
+2987461000006113	Acute myocardial infarction with rupture of ventricle	Exeter
+3024781000006112	Past myocardial infarction diagnosed on ECG AND/OR other special investigation, but currently presenting no symptoms	Exeter
+3024791000006110	Past myocardial infarction diagnosed on electrocardiogram AND/OR other special investigation, but currently presenting no symptoms	Exeter
+3185771000006112	Microinfarct of heart	Exeter
+3202701000006112	Anterolateral infarction by electrocardiogram	Exeter
+3202711000006110	Anterolateral infarction by EKG	Exeter
+3244701000006112	Subendocardial ischemia	Exeter
+3343471000006116	Acute anteroapical myocardial infarction	Exeter
+3371361000006117	Coronary arteriosclerosis	Exeter
+3371371000006112	Arteriosclerotic heart disease	Exeter
+3371381000006110	CAD - Coronary artery disease	Exeter
+3371401000006110	Coronary sclerosis	Exeter
+3371411000006113	CHD - Coronary heart disease	Exeter
+3371421000006117	Coronary heart disease	Exeter
+3381601000006117	Acute myocardial infarction of anterior wall	Exeter
+3427201000006111	AMI - Acute myocardial infarction	Exeter
+3452181000006112	Acute myocardial infarction of lateral wall	Exeter
+3459561000006119	Acute myocardial infarction of apical-lateral wall	Exeter
+3551171000006114	Acute myocardial infarction of high lateral wall	Exeter
+3565871000006113	Acute myocardial infarction of inferolateral wall	Exeter
+3576371000006117	Postmyocardial infarction syndrome	Exeter
+3576391000006116	Postmyocardial infarction pericarditis	Exeter
+3600701000006114	Coronary artery atheroma	Exeter
+3641641000006116	Acute myocardial infarction of anterolateral wall	Exeter
+3645351000006114	Acute nontransmural infarction	Exeter
+3654691000006112	Acute myocardial infarction of posterobasal wall	Exeter
+3655161000006110	Pericarditis secondary to acute myocardial infarction	Exeter
+3699911000006119	Acute myocardial infarction of diaphragmatic wall	Exeter
+3699921000006110	Acute inferior myocardial infarction	Exeter
+3703001000006113	Posterior myocardial infarction on electrocardiogram	Exeter
+3703011000006111	Posterior infarction by EKG	Exeter
+3703021000006115	Posterior myocardial infarction on ECG	Exeter
+3703031000006117	Posterior myocardial infarction on ECG (electrocardiogram)	Exeter
+3745741000006117	Acute myocardial infarction of inferoposterior wall	Exeter
+3784911000006111	Acute myocardial infarction of septum	Exeter
+3784921000006115	Acute myocardial infarction of septum alone	Exeter
+4540461000006118	History of myocardial infarct at age less than sixty	Exeter
+4540481000006111	History of myocardial infarct at age greater than sixty	Exeter
+4585951000006112	EKG myocardial ischemia	Exeter
+4585961000006114	Electrocardiographic myocardial ischemia	Exeter
+4585971000006119	Electrocardiographic myocardial ischaemia	Exeter
+4586031000006113	Electrocardiogram finding of infarction	Exeter
+4586041000006115	Electrocardiographic myocardial infarction	Exeter
+4586051000006118	EKG: myocardial infarction	Exeter
+4586091000006112	EKG: old myocardial infarction	Exeter
+4586101000006118	Electrocardiographic old myocardial infarction	Exeter
+4586111000006115	Anteroseptal infarction on electrocardiogram	Exeter
+4586131000006114	ECG: anteroseptal infarction	Exeter
+4586141000006116	Electrocardiogram: anteroseptal infarction	Exeter
+4586151000006119	ECG: antero-septal infarct	Exeter
+4586171000006112	EKG:posterior/inferior infarct	Exeter
+4586181000006110	Electrocardiographic posterior/inferior infarct	Exeter
+4586201000006111	EKG: subendocardial infarct	Exeter
+4586211000006114	Electrocardiographic subendocardial infarct	Exeter
+4586221000006118	Lateral infarction on electrocardiogram	Exeter
+4586241000006113	Electrocardiogram: lateral infarction	Exeter
+4775881000006117	True posterior wall infarction	Exeter
+4775891000006119	Acute myocardial infarction of atrium	Exeter
+4775931000006111	Aborted myocardial infarction	Exeter
+4775971000006114	Angina	Exeter
+4775981000006112	Cardiac angina	Exeter
+4776001000006111	Anginal syndrome	Exeter
+4776011000006114	AP - Angina pectoris	Exeter
+4776021000006118	Ischemic heart disease - angina	Exeter
+4776031000006115	Ischaemic heart disease - angina	Exeter
+4776051000006110	Single vessel coronary artery disease	Exeter
+4776071000006117	Two coronary vessel disease	Exeter
+4776081000006119	Double vessel coronary artery disease	Exeter
+4776121000006117	Generalised ischaemic myocardial dysfunction	Exeter
+4776131000006119	Generalized ischemic myocardial dysfunction	Exeter
+4776141000006112	Ischemic cardiomyopathy	Exeter
+4776171000006116	Reinfarction of myocardium	Exeter
+4776221000006110	Hemopericardium as current complication following acute myocardial infarction	Exeter
+4776251000006118	Rupture of cardiac wall without hemopericardium as current complication following acute myocardial infarction	Exeter
+5056201000006111	Triple vessel coronary artery disease	Exeter
+5056241000006113	Silent myocardial ischemia	Exeter
+5056251000006110	Asymptomatic ischemia	Exeter
+5056261000006112	Asymptomatic ischaemia	Exeter
+5056271000006117	Acute Q wave infarction - anteroseptal	Exeter
+5056281000006119	Acute non-Q wave infarction - anteroseptal	Exeter
+5056291000006116	Acute Q wave infarction - anterolateral	Exeter
+5056301000006115	Acute non-Q wave infarction - anterolateral	Exeter
+5056311000006117	Acute Q wave infarction - inferior	Exeter
+5056321000006113	Acute non-Q wave infarction - inferior	Exeter
+5056331000006111	Acute Q wave infarction - inferolateral	Exeter
+5056341000006118	Acute non-Q wave infarction - inferolateral	Exeter
+5056351000006116	Acute Q wave infarction - lateral	Exeter
+5056361000006119	Acute non-Q wave infarction - lateral	Exeter
+5056371000006114	Acute widespread myocardial infarction	Exeter
+5056381000006112	Acute Q wave infarction - widespread	Exeter
+5056391000006110	Acute non-Q wave infarction - widespread	Exeter
+5056411000006110	Old anterior myocardial infarction	Exeter
+5056421000006119	Old inferior myocardial infarction	Exeter
+5056431000006116	Old lateral myocardial infarction	Exeter
+5056441000006114	Old posterior myocardial infarction	Exeter
+5056461000006113	MI - Silent myocardial infarction	Exeter
+5056491000006117	Chest pain with normal coronary angiography	Exeter
+5056501000006113	Post-infarction ventricular septal defect	Exeter
+5056521000006115	Defect of ventricular septum following myocardial infarction	Exeter
+5056681000006117	Post-infarction mitral papillary muscle rupture	Exeter
+5056941000006119	Post-infarction pericarditis	Exeter
+5056951000006117	Pericarditis following myocardial infarction	Exeter
+5578731000006113	Aspirin prophylaxis for ischaemic heart disease	Exeter
+5578751000006118	Aspirin prophylaxis for ischemic heart disease	Exeter
+5647291000006110	Ischaemic myocardial dysfunction	Exeter
+5647301000006111	Ischemic myocardial dysfunction	Exeter
+5723591000006111	Infarct myocardiectomy	Exeter
+5723601000006115	Myocardiectomy of infarcted area	Exeter
+5935321000006111	Acute Q wave myocardial infarction	Exeter
+5974481000006116	History of myocardial infarction in last year	Exeter
+5974541000006111	H/O: Treatment for ischemic heart disease	Exeter
+5974551000006113	History of treatment for ischemic heart disease	Exeter
+5974561000006110	History of treatment for ischaemic heart disease	Exeter
+6043771000006118	Non-Q wave myocardial infarction	Exeter
+6053071000006117	Transient myocardial ischemia	Exeter
+6056601000006112	DIGAMI - diabetes mellitus insulin-glucose infusion in acute myocardial infarction	Exeter
+6348651000006112	Myocardial infarction with complication	Exeter
+6360601000006119	Myocardial ischaemia manifest on stress test status post myocardial infarction	Exeter
+6360611000006116	Myocardial ischemia manifest on stress test status post myocardial infarction	Exeter
+6361051000006117	TIMI grade 2: partial perfusion	Exeter
+6361061000006115	Thrombolysis in Myocardial Infarction (TIMI) grade 2: partial perfusion	Exeter
+6361071000006110	Thrombolysis in Myocardial Infarction grade 2: partial perfusion	Exeter
+6361081000006113	TIMI grade 3: complete perfusion	Exeter
+6361091000006111	Thrombolysis in Myocardial Infarction (TIMI) grade 3: complete perfusion	Exeter
+6361101000006117	Thrombolysis in Myocardial Infarction grade 3: complete perfusion	Exeter
+6361111000006119	TIMI grade 1: penetration without perfusion	Exeter
+6361121000006110	Thrombolysis in Myocardial Infarction (TIMI) grade 1: penetration without perfusion	Exeter
+6361131000006113	Thrombolysis in Myocardial Infarction grade 1: penetration without perfusion	Exeter
+6361141000006115	TIMI grade 0: no perfusion	Exeter
+6361151000006118	Thrombolysis in Myocardial Infarction grade 0: no perfusion	Exeter
+6546751000006118	First myocardial infarction	Exeter
+6601121000006118	Coronary artery thrombosis	Exeter
+6601131000006115	CT - Coronary thrombosis	Exeter
+6619191000006115	Past history of myocardial infarction	Exeter
+6619201000006117	Previous myocardial infarction	Exeter
+6651221000006117	STEMI - ST elevation myocardial infarction	Exeter
+6651391000006114	NSTEMI - Non-ST segment elevation MI	Exeter
+6841231000006113	Acute ischaemic heart disease	Exeter
+6841241000006115	Acute ischemic heart disease	Exeter
+6841391000006118	Acute myocardial ischaemia	Exeter
+6841401000006116	Acute myocardial ischemia	Exeter
+6847761000006118	Chronic ischemic heart disease	Exeter
+6847871000006116	Chronic myocardial ischemia	Exeter
+6850801000006111	Disorder of coronary artery	Exeter
+6860251000006115	Ischemic heart disease	Exeter
+6860261000006118	IHD - Ischemic heart disease	Exeter
+6864781000006110	Myocardial ischaemia	Exeter
+6864791000006113	Myocardial ischemia	Exeter
+6864801000006114	Cardiac ischemia	Exeter
+6914971000006118	Myocardial infarction in recovery phase	Exeter
+7084801000006112	Mixed myocardial ischaemia and infarction	Exeter
+7084811000006110	Mixed myocardial ischemia and infarction	Exeter
+7093091000006111	Recent myocardial infarction	Exeter
+7094231000006116	Resolution of myocardial ischaemia	Exeter
+7094241000006114	Resolution of myocardial ischemia	Exeter
+7095701000006119	New myocardial ischaemia compared to prior study	Exeter
+7095711000006116	New myocardial ischemia compared to prior study	Exeter
+7100201000006113	Decreased myocardial ischaemia compared to prior study	Exeter
+7100211000006111	Decreased myocardial ischemia compared to prior study	Exeter
+7102561000006110	New myocardial infarction compared to prior study	Exeter
+7103901000006114	Increased myocardial ischaemia compared to prior study	Exeter
+7103911000006112	Increased myocardial ischemia compared to prior study	Exeter
+7107851000006112	Anterior myocardial infarction on electrocardiogram	Exeter
+7107861000006114	Anterior myocardial infarction on electrocardiogram (EKG)	Exeter
+7107871000006119	Anterior myocardial infarction on ECG	Exeter
+7107881000006116	Anterior myocardial infarction on ECG (electrocardiogram)	Exeter
+7278491000006111	Atherosclerosis of coronary artery	Exeter
+7510331000006117	History of non-ST segment elevation myocardial infarction	Exeter
+7518981000006118	Emergency hospital admission for ischaemic heart disease	Exeter
+7519001000006115	Emergency hospital admission for ischemic heart disease	Exeter
+7571581000006113	Acute anterior ST segment elevation myocardial infarction	Exeter
+7571591000006111	Acute ST segment elevation myocardial infarction of anterior wall	Exeter
+7571601000006115	Acute STEMI (ST elevation myocardial infarction) of anterior wall	Exeter
+7571611000006117	Acute ST segment elevation myocardial infarction of anterior wall involving right ventricle	Exeter
+7571621000006113	Acute anterior ST segment elevation myocardial infarction with right ventricular involvement	Exeter
+7571631000006111	Acute STEMI (ST elevation myocardial infarction) of anterior wall with right ventricular involvement	Exeter
+7572221000006117	Subsequent ST segment elevation myocardial infarction of inferior wall	Exeter
+7572231000006119	Subsequent inferior ST segment elevation myocardial infarction	Exeter
+7572241000006112	Subsequent STEMI (ST elevation myocardial infarction) of inferior wall	Exeter
+7572251000006114	Subsequent ST segment elevation myocardial infarction of anterior wall	Exeter
+7572261000006111	Subsequent STEMI (ST elevation myocardial infarction) of anterior wall	Exeter
+7572271000006116	Subsequent anterior ST segment elevation myocardial infarction	Exeter
+7572281000006118	Subsequent ST segment elevation myocardial infarction	Exeter
+7572291000006115	Subsequent STEMI (ST elevation myocardial infarction)	Exeter
+7572301000006119	Acute myocardial infarction during procedure	Exeter
+7572311000006116	Acute periprocedural myocardial infarction	Exeter
+7572321000006112	Acute ST segment elevation myocardial infarction of inferior wall	Exeter
+7572331000006110	Acute STEMI (ST elevation myocardial infarction) of inferior wall	Exeter
+7572341000006117	Acute inferior ST segment elevation myocardial infarction	Exeter
+7572841000006111	Acute myocardial infarction of inferior wall involving right ventricle	Exeter
+7572851000006113	Acute myocardial infarction of inferior wall with right ventricular involvement	Exeter
+7572861000006110	Acute myocardial infarction of anterior wall involving right ventricle	Exeter
+7572871000006115	Acute myocardial infarction of anterior wall with right ventricular involvement	Exeter
+7572881000006117	Acute ST segment elevation myocardial infarction of inferior wall involving right ventricle	Exeter
+7572891000006119	Acute inferior ST segment elevation myocardial infarction with right ventricular involvement	Exeter
+7572901000006115	Acute STEMI (ST elevation myocardial infarction) of inferior wall with right ventricular involvement	Exeter
+7574041000006111	Mitral valve regurgitation due to acute myocardial infarction	Exeter
+7574051000006113	Mitral regurgitation due to acute myocardial infarction	Exeter
+7574081000006117	Mitral valve regurgitation due to acute myocardial infarction without papillary muscle and chordal rupture	Exeter
+7574101000006113	Mitral valve regurgitation due to acute myocardial infarction with papillary muscle and chordal rupture	Exeter
+7574481000006111	Subsequent non-ST segment elevation myocardial infarction	Exeter
+7574491000006114	Subsequent NSTEMI (non-ST segment elevation myocardial infarction)	Exeter
+7662871000006115	Inducible ischaemia manifest on stress test post myocardial infarction	Exeter
+7662881000006117	Inducible ischemia manifest on stress test post myocardial infarction	Exeter
+7696501000006114	Resting ischaemia	Exeter
+7696511000006112	Resting ischemia	Exeter
+7696521000006116	Resting ischaemia co-occurrent and due to ischaemic heart disease	Exeter
+7696531000006118	Resting ischemia co-occurrent and due to ischemic heart disease	Exeter
+7703511000006110	Subacute ischaemic heart disease	Exeter
+7703521000006119	Subacute ischemic heart disease	Exeter
+7789771000006114	Non-obstructive atherosclerosis of coronary artery	Exeter
+7807021000006119	Myocardial infarction clinical management plan	Exeter
+7848501000006110	Ventricular aneurysm as current complication following acute myocardial infarction	Exeter
+7848511000006113	Ventricular aneurysm following acute myocardial infarction	Exeter
+7848521000006117	Pulmonary embolism as current complication following acute myocardial infarction	Exeter
+7848531000006119	Pulmonary embolism following acute myocardial infarction	Exeter
+7848541000006112	Arrhythmia as current complication following acute myocardial infarction	Exeter
+7848551000006114	Arrhythmia following acute myocardial infarction	Exeter
+7848561000006111	Cardiogenic shock unrelated to mechanical complications as current complication following acute myocardial infarction	Exeter
+7848571000006116	Cardiogenic shock following acute myocardial infarction	Exeter
+7965621000006110	History of myocardial infarction in last eight weeks	Exeter
+7965631000006113	History of MI less than 8 weeks	Exeter
+7966931000006114	angina associated with type 2 diabetes mellitus	Bidulka
+7966941000006116	angina associated with type ii diabetes mellitus	Bidulka
+7966951000006119	diabetic angina pectoris associated with type 2 diabetes mellitus	Bidulka
+8004261000006118	Acute myocardial infarction due to left coronary artery occlusion	Exeter
+8011041000006111	Acute myocardial infarction due to right coronary artery occlusion	Exeter
+8032161000006112	Coronary arteriosclerosis in patient with history of previous myocardial infarction	Exeter
+8087551000006113	History of acute ST segment elevation myocardial infarction	Exeter
+8087751000006116	Acute ST segment elevation myocardial infarction involving left anterior descending coronary artery	Exeter
+8087771000006114	Acute ST segment elevation myocardial infarction involving left main coronary artery	Exeter
+9843951000006115	Acute ST segment elevation myocardial infarction of posterolateral wall	Exeter
+9843961000006118	Acute ST segment elevation myocardial infarction of anterolateral wall	Exeter
+9843981000006111	Acute ST segment elevation myocardial infarction of lateral wall	Exeter
+9843991000006114	Acute ST segment elevation myocardial infarction of anteroseptal wall	Exeter
+9844011000006119	Acute ST segment elevation myocardial infarction of posterior wall	Exeter
+9844021000006110	Acute ST segment elevation myocardial infarction due to left coronary artery occlusion	Exeter
+9844031000006113	Acute ST segment elevation MI (myocardial infarction) due to left coronary artery occlusion	Exeter
+9844051000006118	Acute ST segment elevation myocardial infarction due to right coronary artery occlusion	Exeter
+9844061000006116	Acute ST segment elevation MI (myocardial infarction) due to right coronary artery occlusion	Exeter
+9844071000006111	Acute ST segment elevation myocardial infarction of septum	Exeter
+9844081000006114	Acute ST segment elevation myocardial infarction of posterobasal wall	Exeter
+9868571000006116	Mural thrombus of left ventricle following acute myocardial infarction	Exeter
+11778311000006116	Pericarditis due to acute myocardial infarction	Exeter
+12122331000006116	Acute ST segment elevation myocardial infarction of inferolateral wall	Exeter
+12122341000006114	Acute ST segment elevation myocardial infarction of inferoposterior wall	Exeter
+12220751000006113	Hemopericardium due to and following acute myocardial infarction	Exeter
+12220761000006110	Haemopericardium due to and following acute myocardial infarction	Exeter
+12220771000006115	Atrial septal defect due to and following acute myocardial infarction	Exeter
+12220781000006117	Rupture of chordae tendinae due to and following acute myocardial infarction	Exeter
+12220791000006119	Thrombosis of atrium, auricular appendage, and ventricle due to and following acute myocardial infarction	Exeter
+12221301000006119	Cardiac rupture due to and following acute myocardial infarction	Exeter
+12359091000006115	Mitral valve regurgitation due to and following acute myocardial infarction	Exeter
+12368981000006116	Ventricular aneurysm due to and following acute myocardial infarction	Exeter
+12368991000006118	Pulmonary embolism due to and following acute myocardial infarction	Exeter
+12369001000006118	Arrhythmia due to and following acute myocardial infarction	Exeter
+12482781000006111	Aspirin prophylaxis - IHD	Exeter
+12483401000006117	Certain current complications following acute myocardial infarction	Exeter
+12490701000006116	Admit ischaemic heart disease emergency	Exeter
+13930031000006112	Delayed postmyocardial infarction pericarditis	Exeter
+13930051000006117	Dressler's syndrome	Exeter
+13935161000006114	Acute myocardial infarction of right ventricle	Exeter
+13935201000006115	Acute apical myocardial infarction of heart	Exeter
+13935211000006117	Acute myocardial infarction of inferolateral wall with posterior extension	Exeter
+13941091000006115	Acute ST segment elevation myocardial infarction due to proximal left anterior descending coronary artery occlusion	Exeter
+13941111000006112	Acute STEMI (ST elevation myocardial infarction) due to proximal LAD (left anterior descending) coronary artery occlusion	Exeter
+13941141000006111	Acute ST segment elevation myocardial infarction due to mid left anterior descending coronary artery occlusion	Exeter
+13941161000006110	Acute STEMI (ST elevation myocardial infarction) due to mid LAD (left anterior descending) coronary artery occlusion	Exeter
+13941211000006118	Acute ST segment elevation myocardial infarction due to distal left anterior descending coronary artery occlusion	Exeter
+13941231000006112	Acute STEMI (ST elevation myocardial infarction) due to distal LAD (left anterior descending) coronary artery occlusion	Exeter
+13945211000006116	Acute ST segment elevation myocardial infarction due to occlusion of anterior descending branch of left coronary artery	Exeter
+13945981000006117	Acute ST segment elevation myocardial infarction due to occlusion of septal branch of anterior descending branch of left coronary artery	Exeter
+13947721000006111	Acute ST segment elevation myocardial infarction due to occlusion of intermediate artery	Exeter
+13961341000006118	Acute ST segment elevation myocardial infarction due to occlusion of distal portion of right coronary artery	Exeter
+13961351000006116	Acute STEMI (ST elevation myocardial infarction) due to distal RCA (right coronary artery) occlusion	Exeter
+13961371000006114	Acute ST segment elevation myocardial infarction due to occlusion of mid portion of right coronary artery	Exeter
+13961381000006112	Acute STEMI (ST elevation myocardial infarction) due to mid RCA (right coronary artery) occlusion	Exeter
+13961421000006119	Acute ST segment elevation myocardial infarction due to occlusion of marginal branch of right coronary artery	Exeter
+13961431000006116	Acute STEMI (ST elevation myocardial infarction) due to AM (acute marginal) branch of RCA (right coronary artery) occlusion	Exeter
+13961441000006114	Acute ST segment elevation myocardial infarction due to occlusion of posterior descending branch of right coronary artery	Exeter
+13961451000006111	Acute STEMI (ST elevation myocardial infarction) due to PDA (posterior descending artery) branch of RCA (right coronary artery) occlusion	Exeter
+13961461000006113	Acute ST segment elevation myocardial infarction due to occlusion of posterior lateral branch of right coronary artery	Exeter
+13961471000006118	Acute STEMI (ST elevation myocardial infarction) due to PL (posterolateral) branch of RCA (right coronary artery) occlusion	Exeter
+14015031000006119	Myocardial infarction due to demand ischaemia	Exeter
+14057221000006111	Rupture of ventricle due to acute myocardial infarction	Exeter
+14639991000006115	Administration of prophylactic aspirin for ischaemic heart disease	Exeter

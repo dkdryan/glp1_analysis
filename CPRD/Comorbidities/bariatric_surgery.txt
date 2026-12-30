@@ -1,0 +1,67 @@
+medcodeid	term	original_row_index
+268661013	Roux-en-Y oesophagogastrectomy	0
+269128010	Bypass of stomach by anastomosis of oesophagus to duodenum	1
+269142019	Revision of anastomosis of stomach to transposed jejunum	2
+269143012	Conversion to anastomosis of stomach to transposed jejunum	3
+270433011	Roux-en-y choledochoenterostomy	4
+394135013	Bypass of stomach by anastomosis of stomach to duodenum	5
+394136014	Bypass of stomach by anastomosis of stomach to jejunum	6
+394251013	Roux-en-Y procedure for biliary atresia	7
+394266011	Roux-en-Y pancreaticojejunostomy	8
+410942011	Roux-en-Y cholecystojejunostomy	9
+2532982016	Laparoscopic adjustable gastric banding	10
+2675969012	Laparoscopic sleeve gastrectomy	11
+2676331015	Removal of gastric band	12
+206821000006116	Printer high gastric bypass	13
+245911000006117	Partial gastrectomy and anastomosis of stomach to transposed jejunum	14
+363171000000115	Sleeve gastrectomy with duodenal switch	15
+363331000000119	Sleeve gastrectomy	16
+530851000006113	Bypass of stomach by anastomosis of stomach to transposed jejunum	17
+593951000006115	Conversion from previous anastomosis of stomach to transposed jejunum	18
+637091000000114	Laparoscopic gastric bypass	19
+716651000006115	Mason high gastric bypass	20
+742371000000117	History of bypass of stomach	21
+743041000000117	Maintenance of gastric band	22
+1009221000006119	Laparascopic sleeve gastrectomy	23
+1715151000000113	H/O: bariatric operative procedure	24
+1749561000006115	H/O: bariatric operative procedure	25
+1715151000000113	H/O: bariatric operative procedure	26
+1749561000006115	H/O: bariatric operative procedure	27
+1764881000006117	History of bariatric operative procedure	28
+1978861000006115	Bariatric surgery follow-up	29
+1979001000006115	Bariatric operative procedure	30
+2677191000006116	Gastric bypass operation	31
+2996491000006115	Printen and Mason operation, high gastric bypass	32
+3255571000006110	Anastomosis, Roux-en-Y	33
+3296771000006117	Bypass gastrojejunostomy	34
+4657591000006117	Total gastrectomy and Roux-en-Y oesophagojejunal anastomosis	35
+4657621000006115	Partial gastrectomy with Roux-en-Y jejunal anastomosis	36
+4657771000006112	Roux-en-Y gastrojejunostomy	37
+4657801000006114	Roux-en-y gastric bypass	38
+4663561000006113	Roux-en-Y drainage of pancreatic cyst	39
+5387001000006110	Roux-en-Y - action	40
+5387011000006113	Roux-en-Y	41
+5897211000006119	Roux-en-Y hepaticojejunostomy	42
+6838641000006113	Gastric band attached	43
+6838651000006110	Gastric band free	44
+7104971000006118	History of laparoscopic adjustable gastric banding	45
+7104981000006115	History of laparoscopic gastric banding device	46
+7143951000006116	Adjustment of gastric banding using fluoroscopic guidance	47
+7262881000006115	Bypass of stomach	48
+7262891000006117	Gastric bypass	49
+7471731000006110	Gastric band	50
+7473111000006116	Gastric band access port kit	51
+7489621000006113	History of bariatric surgical procedure	52
+7489641000006118	History of bariatric surgery	53
+7508511000006118	History of gastric bypass	54
+7549831000006112	Intragastric band	55
+7636971000006117	Laparoscopic bypass gastrojejunostomy	56
+7642441000006118	Laparoscopic bypass of stomach	57
+8106101000006110	Infection due to gastric band procedure	58
+8106111000006113	Gastric band procedure complication	59
+8106211000006119	History of sleeve gastrectomy	60
+9348301000006111	History of removal of gastric banding device	61
+13620221000006118	Gastric sleeve	62
+13965131000006111	Endoscopic sleeve gastroplasty	63
+13965141000006118	ESG - endoscopic sleeve gastroplasty	64
+14671741000006111	Bariatric surgery	65

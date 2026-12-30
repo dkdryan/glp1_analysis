@@ -1,0 +1,129 @@
+prodcodeid	term
+10212141000033111	Prednisolone 10mg tablets
+10212341000033114	Prednisolone 20mg tablets
+10212441000033115	Pevanti 2.5mg tablets (Advanz Pharma)
+10212541000033119	Pevanti 5mg tablets (Advanz Pharma)
+10212641000033118	Pevanti 10mg tablets (Advanz Pharma)
+10212741000033110	Pevanti 20mg tablets (Advanz Pharma)
+10212941000033113	Pevanti 25mg tablets (Advanz Pharma)
+10213841000033110	Dexamethasone 20mg/5ml oral solution sugar free
+10262941000033112	Budesonide 9mg modified-release tablets
+10263141000033115	Cortiment 9mg modified-release tablets (Ferring Pharmaceuticals Ltd)
+10266841000033117	Prednisolone 5mg/5ml oral solution unit dose
+10494341000033117	Prednisolone 10mg/ml oral solution sugar free
+10988941000033111	Prednisolone Dompe Oral solution 5 mg/5 ml unit dose
+11072141000033115	Dexamethasone 2mg soluble tablets sugar free
+11072241000033110	Dexamethasone 4mg soluble tablets sugar free
+11072341000033117	Dexamethasone 8mg soluble tablets sugar free
+1114241000033116	Prednisolone 2.5mg gastro-resistant tablets
+1114341000033114	Prednisolone 5mg gastro-resistant tablets
+1127341000033111	Prednisolone 5mg soluble tablets
+1130741000033110	Prednisolone 25mg tablets
+1130841000033117	Prednisolone Steaglate Tablets 6.65 mg
+1131741000033117	Prednisolone 1mg tablets
+1131841000033110	Prednisolone 2.5mg tablets
+1131941000033119	Prednisolone 5mg tablets
+1132041000033113	Prednisone Tablets 1 mg
+1132141000033112	Prednisone Tablets 5 mg
+1137041000033111	Precortisyl Tablets 1 mg
+1137141000033110	Precortisyl Tablets 5 mg
+1137241000033115	Precortisyl Forte Tablets 25 mg
+11507841000033115	Prednisolone 1mg gastro-resistant tablets
+11664841000033116	Prednisolone 30mg tablets
+12389541000033113	Glensoludex 2mg soluble tablets (Glenmark Pharmaceuticals Europe Ltd)
+12389641000033114	Glensoludex 4mg soluble tablets (Glenmark Pharmaceuticals Europe Ltd)
+12389741000033117	Glensoludex 8mg soluble tablets (Glenmark Pharmaceuticals Europe Ltd)
+12398241000033119	Dexamethasone 40mg tablets
+12575941000033114	Dexamethasone 8mg tablets
+12633241000033111	Hydrocortisone 500microgram granules in capsules for opening
+12633341000033118	Hydrocortisone 1mg granules in capsules for opening
+12633441000033112	Hydrocortisone 2mg granules in capsules for opening
+12633541000033113	Hydrocortisone 5mg granules in capsules for opening
+12633641000033114	Alkindi 0.5mg granules in capsules for opening (Diurnal Ltd)
+12633741000033117	Alkindi 1mg granules in capsules for opening (Diurnal Ltd)
+12633841000033110	Alkindi 2mg granules in capsules for opening (Diurnal Ltd)
+12633941000033119	Alkindi 5mg granules in capsules for opening (Diurnal Ltd)
+12890041000033114	Hydrocortisone 10mg soluble tablets sugar free
+13010241000033114	Hydventia 10mg tablets (OcXia)
+13010341000033116	Hydventia 20mg tablets (OcXia)
+143041000033117	Betnelan 500microgram tablets (Focus Pharmaceuticals Ltd)
+144641000033113	Betamethasone 500microgram soluble tablets sugar free
+144841000033114	Betnesol 500microgram soluble tablets (Focus Pharmaceuticals Ltd)
+145441000033110	Betamethasone 500microgram tablets
+1470141000033114	Triamcinolone Tablets 2 mg
+1470241000033119	Triamcinolone Tablets 4 mg
+1581041000033119	Calcort 30mg tablets (Shire Pharmaceuticals Ltd)
+1581141000033115	Calcort 1mg tablets (Shire Pharmaceuticals Ltd)
+1601341000033113	Deflazacort 30mg tablets
+1601441000033119	Deflazacort 1mg tablets
+169341000033114	Budesonide 3mg gastro-resistant modified-release capsules
+1718241000033117	Budenofalk 3mg gastro-resistant capsules (Dr. Falk Pharma UK Ltd)
+1718341000033110	Budesonide 3mg gastro-resistant capsules
+1830141000033115	Hydrocortisone 5mg/5ml oral suspension
+210841000033110	Calcort 6mg tablets (Sanofi)
+2146441000033119	Dexsol 2mg/5ml oral solution (Rosemont Pharmaceuticals Ltd)
+2146541000033118	Dexamethasone 2mg/5ml oral solution sugar free
+2149441000033113	Hydrocortisone 25mg/5ml oral suspension
+2372141000033116	*Cortisone Acetate Tablets
+2372541000033113	*Cortisone Acetate Pills (Sucrose)
+2509341000033118	*Prednisolone Tablets
+2509741000033117	*Prednisolone Pills (Sucrose)
+2623741000033116	Hydrocortisone 5mg/5ml oral suspension sugar free
+336441000033112	Corlan 2.5mg Pellets (Auden McKenzie (Pharma Division) Ltd)
+369541000033110	Cortisone Acetate Tablets 5 mg
+371941000033113	Cortisone 25mg tablets
+372041000033119	Cortisone Tablets 5 mg
+372141000033115	Cortistab Tablets 25 mg
+372241000033110	Cortistab Tablets 5 mg
+372341000033117	Cortisyl Tablets 25 mg
+375641000033116	Cortelan Tablets 25 mg
+4214041000033115	Beclometasone 5mg gastro-resistant modified-release tablets
+4214141000033116	Clipper 5mg gastro-resistant modified-release tablets (Chiesi Ltd)
+428941000033110	Deflazacort 6mg tablets
+429141000033119	Decortisyl Tablets 5 mg
+429441000033110	Deltastab Tablets 1 mg
+429541000033111	Deltastab Tablets 5 mg
+429841000033113	Dexamethasone Tablets 250 micrograms
+430841000033118	Decadron 500microgram tablets (Organon Pharma (UK) Ltd)
+431541000033114	Deltacortril 2.5mg gastro-resistant tablets (Phoenix Labs Ltd)
+431641000033110	Deltacortril 5mg gastro-resistant tablets (Phoenix Labs Ltd)
+431841000033111	Dexamethasone 2mg tablets
+431941000033115	Dexamethasone 500microgram tablets
+521541000033116	Entocort CR 3mg capsules (Tillotts Pharma UK Ltd)
+5506241000033117	Dexamethasone 4mg tablets
+5900641000033111	Dexamethasone 5mg/5ml oral solution
+5900741000033119	Dexamethasone 5mg/5ml oral suspension
+5900841000033112	Dexamethasone 500micrograms/5ml oral solution
+5900941000033116	Dexamethasone 500micrograms/5ml oral suspension
+5990141000033115	Prednisone 1mg modified-release tablets
+5990241000033110	Prednisone 2mg modified-release tablets
+5990341000033117	Prednisone 5mg modified-release tablets
+5990641000033113	Lodotra 1mg modified-release tablets (Napp Pharmaceuticals Ltd)
+5990741000033116	Lodotra 2mg modified-release tablets (Napp Pharmaceuticals Ltd)
+5990841000033114	Lodotra 5mg modified-release tablets (Napp Pharmaceuticals Ltd)
+6512041000033112	Budesonide 9mg gastro-resistant granules sachets
+6512141000033111	Budenofalk 9mg gastro-resistant granules sachets (Dr. Falk Pharma UK Ltd)
+6512741000033110	Martapan 2mg/5ml oral solution (Martindale Pharmaceuticals Ltd)
+738041000033118	Hydrocortisone 2.5mg muco-adhesive buccal tablets sugar free
+740241000033111	Hydrocortisone 10mg/5ml oral suspension
+742241000033110	Hydrocortisone 20mg tablets
+742341000033117	Hydrocortistab Tablets 20 mg
+744541000033116	Hydrocortisone 10mg tablets
+744641000033115	Hydrocortone 10mg tablets (Auden McKenzie (Pharma Division) Ltd)
+744741000033112	Hydrocortone 20mg tablets (Auden McKenzie (Pharma Division) Ltd)
+8141941000033110	Hydrocortisone 5mg modified-release tablets
+8142041000033116	Hydrocortisone 20mg modified-release tablets
+8142141000033117	Plenadren 5mg modified-release tablets (Takeda UK Ltd)
+8142241000033112	Plenadren 20mg modified-release tablets (Takeda UK Ltd)
+8494441000033110	Dilacort 2.5mg gastro-resistant tablets (Crescent Pharma Ltd)
+8494541000033111	Dilacort 5mg gastro-resistant tablets (Crescent Pharma Ltd)
+898441000033115	Medrone 100mg tablets (Pfizer Ltd)
+898541000033119	Methylprednisolone 100mg tablets
+899641000033110	Medrone 16mg tablets (Pfizer Ltd)
+899741000033118	Medrone 2mg tablets (Pfizer Ltd)
+899841000033111	Medrone 4mg tablets (Pfizer Ltd)
+903141000033113	Methylprednisolone 16mg tablets
+904141000033111	Methylprednisolone 2mg tablets
+904241000033116	Methylprednisolone 4mg tablets
+9119141000033118	Prednisolone 15mg/5ml oral solution
+9122441000033114	Dexamethasone 10mg/5ml oral solution sugar free

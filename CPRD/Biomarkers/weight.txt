@@ -1,0 +1,79 @@
+medcodeid	term	source	bidulka_term_if_different
+253677014	Body weight	Both	O/E - weight
+406169014	Weight steady	Both	
+11905011000006114	O/E - weight	Exeter	
+253688015	O/E - weight NOS	Both	
+411922013	O/E - overweight	Both	
+280881000006115	O/E - obese	Exeter	
+253680010	O/E - weight within 10% ideal	Both	
+402435016	O/E - weight 10-20% over ideal	Both	
+1780175010	Baseline weight	Both	
+217781000000116	O/E - weight greater than 20% over ideal	Both	O/E - weight > 20% over ideal
+2159952010	Underweight	Both	[D]Underweight
+356960015	Overweight	Both	
+253576010	O/E - obese	Exeter	
+253687013	O/E - Underweight	Both	
+2536041016	Weight static	Both	
+59281000006111	Weight screening	Both	Weight screen
+3203281000006116	Normal weight	Exeter	
+253679012	O/E -weight 10-20% below ideal	Both	
+272551000006116	O/E - weight > 20% below ideal	Both	
+6702411000006117	General appraisal of patient weight	Exeter	
+13638231000006115	Self reported body weight	Exeter	
+4150511000006113	Weight finding	Exeter	
+5524151000006112	Weight stable	Exeter	
+7309791000006112	Dry body weight	Exeter	
+4551811000006113	On examination - weight	Exeter	
+5892251000006115	Body weight problem	Exeter	
+4551821000006117	O/E - weight greater than 20% below ideal	Exeter	
+3514400010	Current body weight	Exeter	
+2934311000006118	Weight	Exeter	
+6251151000006116	Body weight measure	Exeter	
+7309801000006113	Dry weight	Exeter	
+5117851000006111	Patient overweight	Exeter	
+5256251000006115	Patient underweight	Exeter	
+7378901000006115	Overweight in childhood	Exeter	
+7037161000006118	Body weight without shoes	Exeter	
+5507901000006110	O/E - weight greater than 20% over ideal	Exeter	
+7764411000006112	Severe underweight in infants children and adolescents	Exeter	
+3636756019	Underweight in childhood	Exeter	
+4550451000006118	On examination - obese	Exeter	
+4551831000006119	On examination - weight greater than 20% below ideal	Exeter	
+4551851000006114	On examination - weight 10-20% below ideal	Exeter	
+4551871000006116	On examination - weight within 10% ideal	Exeter	
+5507891000006111	On examination - weight 10-20% over ideal	Exeter	
+5579041000006111	On examination - overweight	Exeter	
+12702731000006115	O/E - weight > 20% over ideal	Exeter	
+5507911000006113	On examination - weight greater than 20% over ideal	Exeter	
+4551891000006115	On examination - Underweight	Exeter	
+6702421000006113	General appraisal of weight	Exeter	
+2934301000006116	Body weight	Exeter	
+4123251000006116	Body weight AND/OR growth problem	Exeter	
+6251121000006113	Body weight characteristic	Exeter	
+6251161000006119	Weight measurement	Exeter	
+7035491000006110	Body weight with shoes	Exeter	
+7764391000006112	Moderate underweight in infants children and adolescents	Exeter	
+7764381000006114	Moderate underweight in infancy childhood and adolescence	Exeter	
+7764401000006114	Severe underweight in infancy childhood and adolescence	Exeter	
+3506663014	Weight abnormal for age	Exeter	
+3506664015	Body weight abnormal for age	Exeter	
+3636754016	Underweight in infancy	Exeter	
+3636758018	Underweight in adolescence	Exeter	
+252191014	Weight increasing	Bidulka	
+252192019	Weight decreasing	Bidulka	
+253847018	Body mass index index 25-29 - overweight	Bidulka	
+317244017	[D]Failure to gain weight	Bidulka	
+451201014	Weight monitoring	Bidulka	
+567001000000116	Counterweight programme	Bidulka	
+857681000006117	Weight reduction clinic	Bidulka	
+908721000006111	[RFC] Overweight/ underweight	Bidulka	
+909921000006118	[RFC] Weight problem	Bidulka	
+910251000006110	[RFC] Overweight	Bidulka	
+910261000006112	[RFC] Underweight	Bidulka	
+923851000006110	O/E - weight	Bidulka	
+982581000006118	Weight (Over)	Bidulka	
+982591000006115	Weight (Under)	Bidulka	
+1750501000006114	Checking weight monitoring	Bidulka	
+1809441000006111	Weight change	Bidulka	
+1910911000006118	Reported weight	Bidulka	
+2316211000000111	Unintentional weight gain	Bidulka	
