@@ -1,0 +1,5 @@
+medcodeid	term	original_row_index	Observations	OriginalReadCode	CleansedReadCode	SnomedCTConceptId	SnomedCTDescriptionId	Release	EmisCodeCategoryId
+102726013	Multiple endocrine neoplasia, type 2	3473	802	ESCTMU2		61808009	102726013		32
+972881000006111	** Psychological & psychiatric problems in men2	104925	1	TRIQQZZ44		972881000006107	972881000006111		37
+3499541000006114	Multiple endocrine neoplasia, type 2b	162250	3	^ESCTMU349954		61530001	102223016		32
+7813481000006119	Multiple endocrine neoplasia type 2A	257996	4	^ESCTMU781348		721188000	3324562010		31

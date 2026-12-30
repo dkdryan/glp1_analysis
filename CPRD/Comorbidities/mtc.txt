@@ -1,0 +1,5 @@
+medcodeid	term	original_row_index	Observations	OriginalReadCode	CleansedReadCode	SnomedCTConceptId	SnomedCTDescriptionId	Release	EmisCodeCategoryId
+5354811000006119	Medullary thyroid carcinoma	204935	608	^ESCTME535481		255032005	380012018		32
+5354821000006110	Medullary carcinoma of thyroid	204936	2	^ESCTME535482		255032005	380013011		32
+7097101000006113	History of medullary carcinoma of thyroid	245463	1	^ESCTHI709710		429016002	2693282017		31
+15408251000006110	Primary medullary thyroid carcinoma	298165	9	^ESCT1540825		1288003006	5262189012		32
